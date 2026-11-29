@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "norbert",
+    "firstName": "Norbert",
+    "lastName": "Platzer",
+    "title": "Director of Operations",
+    "company": "BMAsia",
+    "mobile": "+66 85 664 4142",
+    "office": "+66 2 153 3520",
+    "email": "norbert@bmasiamusic.com",
+    "website": "https://bmasiamusic.com",
+    "whatsapp": true
+  },
+  {
+    "slug": "nikki",
+    "firstName": "Nikallaya",
+    "lastName": "Hameede",
+    "nickname": "Nikki",
+    "title": "Music Experience Assistant",
+    "company": "BMAsia",
+    "mobile": "+66 63 237 7765",
+    "office": "+66 2 153 3520",
+    "email": "nikki.h@bmasiamusic.com",
+    "website": "https://bmasiamusic.com",
+    "whatsapp": true
+  }
+]

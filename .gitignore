@@ -48,3 +48,6 @@ CLAUDE.local.md
 **/public/workbox-*.js
 
 /lib/generated/prisma
+
+# Local Gmail signature helpers written by scripts/contact-cards/build.mjs
+tmp/contact-card-signatures/

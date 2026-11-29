@@ -25,5 +25,5 @@ export default defineConfig([
       '@next/next/no-assign-module-variable': 'off',
     },
   },
-  globalIgnores(['.next/**', 'out/**', 'build/**', 'node_modules/**', 'next-env.d.ts', 'tmp/**']),
+  globalIgnores(['.next/**', 'out/**', 'build/**', 'node_modules/**', 'next-env.d.ts', 'tmp/**', 'scripts/contact-cards/vendor/**']),
 ]);
