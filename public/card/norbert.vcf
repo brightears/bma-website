@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Platzer;Norbert;;;
+FN:Norbert Platzer
+ORG:BMAsia
+TITLE:Director of Operations
+TEL;TYPE=CELL:+66856644142
+TEL;TYPE=WORK,VOICE:+6621533520
+EMAIL;TYPE=INTERNET,WORK:norbert@bmasiamusic.com
+URL;TYPE=WORK:https://bmasiamusic.com
+END:VCARD
