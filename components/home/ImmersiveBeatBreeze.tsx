@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { MusicLabPromo } from './MusicLabPromo';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   ArrowDown,
@@ -746,6 +747,8 @@ export function ImmersiveBeatBreeze() {
           </div>
         </div>
       </section>
+
+      {locale === 'en' && <MusicLabPromo />}
 
       <section className={styles.story} id="bmasia-story">
         <div className={styles.storyHeading}>

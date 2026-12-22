@@ -67,6 +67,7 @@ export function Footer() {
               links={[
                 { label: t('howItWorks'), href: local('/how-it-works') },
                 { label: t('musicLicensing'), href: local('/licensing') },
+                ...(locale === 'en' ? [{ label: 'Music Lab', href: local('/music-lab/') }] : []),
                 { label: t('about'), href: local('/about') },
                 { label: t('talkToBMAsia'), href: local('/quotation') },
               ]}

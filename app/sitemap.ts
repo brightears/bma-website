@@ -62,5 +62,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
+  for (const slug of ['music-lab', 'first-song']) {
+    sitemapEntries.push({ url: BASE_URL + '/en/' + slug + '/', lastModified, changeFrequency: 'monthly', priority: 0.7 });
+  }
   return sitemapEntries;
 }
