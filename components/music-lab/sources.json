@@ -1,0 +1,38 @@
+{
+  "cue": {
+    "origin": "Original glass chimes, synthesised locally.",
+    "lufs": -27.0,
+    "true_peak": -13.1,
+    "sha256": "726a422d0b7faa440641464093d915c165f428e1872c47961eae565ab33cb211"
+  },
+  "A": {
+    "track": "Blue Small Happiness",
+    "source": "daytime.mp3",
+    "original_sha256": "f2345c2ac296ac436c2f6bc879bfc2fe02437933bd471ef0fa5e69ab1ed51922",
+    "from_seconds": 1.75,
+    "duration": 12,
+    "lufs": -21.0,
+    "true_peak": -6.4,
+    "sha256": "a3461a0e65b127804297f2a423e7db11d47e7ea48b21b1b1140909461e8de1a0"
+  },
+  "B": {
+    "track": "Aqua Ignite",
+    "source": "late-night.mp3",
+    "original_sha256": "69834be8bae3fd4ac871fabe9dfd1711682e2a33a922b14896d0e0f64ebb09bb",
+    "from_seconds": 1.315,
+    "duration": 12,
+    "lufs": -21.0,
+    "true_peak": -6.6,
+    "sha256": "855964778e23c86e97933948af808005537f356378fee77ca5e79b9c57b9545a"
+  },
+  "C": {
+    "track": "Burning Glow",
+    "source": "evening.mp3",
+    "original_sha256": "2e2915c8b5fc59d40dc9bea721af414a03a3843cf771559a0354de6fe9d966db",
+    "from_seconds": 1.055,
+    "duration": 12,
+    "lufs": -21.0,
+    "true_peak": -7.5,
+    "sha256": "3886d28d631470d729b74928696303c31a0f77429195c078fd3ba78fbe59dd3e"
+  }
+}
