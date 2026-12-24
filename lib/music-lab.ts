@@ -3,6 +3,12 @@
 export const firstSongUrl = '/en/first-song/';
 export const changeover = Date.parse('2027-01-01T00:00:00+07:00');
 
+// The proxy may supply an internal origin. Preserve the event and campaign query
+// while letting the browser resolve the destination against the public site.
+export function redirectToFirstSong(url: URL) {
+  return new Response(null, { status: 307, headers: { Location: firstSongUrl + url.search } });
+}
+
 export function isCountdown(now: number) {
   return now < changeover;
 }

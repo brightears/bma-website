@@ -1,4 +1,4 @@
-import { selectOccasion } from '@/lib/music-lab';
+import { redirectToFirstSong, selectOccasion } from '@/lib/music-lab';
 import { renderFirstSong } from '@/components/music-lab/first-song';
 
 export const dynamic = 'force-dynamic';
@@ -6,8 +6,7 @@ export const dynamic = 'force-dynamic';
 export async function GET(request: Request, { params }: { params: Promise<{ locale: string }> }) {
   const url = new URL(request.url);
   if ((await params).locale !== 'en') {
-    url.pathname = '/en/first-song/';
-    return Response.redirect(url, 307);
+    return redirectToFirstSong(url);
   }
   const occasion = selectOccasion(Date.now(), url.searchParams.get('event'));
   // A standalone document keeps the rehearsal isolated from the site audio,
