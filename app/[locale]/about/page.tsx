@@ -133,12 +133,12 @@ export default function AboutPage() {
 
             <div className="mt-14 grid gap-5 lg:grid-cols-2">
               <RouteCard
-                image="/images/product-bb-hero.webp"
+                image="/images/beat-breeze/playlist-cover-lit-window.webp"
                 eyebrow={t('routes.beatBreeze.label')}
                 title="Beat Breeze"
                 text={t('routes.beatBreeze.text')}
-                accent="text-[#f0a539]"
-                border="border-[#f0a539]/22 hover:border-[#f0a539]/45"
+                accent="text-[#6fe9dc]"
+                border="border-[#6fe9dc]/[0.22] hover:border-[#6fe9dc]/45"
               >
                 <Link href={local('/beat-breeze')} className="bma-text-link">
                   {t('routes.beatBreeze.cta')} <ArrowRight className="h-4 w-4" aria-hidden="true" />

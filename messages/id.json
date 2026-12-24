@@ -647,11 +647,11 @@
       "zonesReady": "{count} zona siap",
       "explainable": "Dapat dijelaskan",
       "waysLabel": "Satu sistem, dua cara bekerja",
-      "waysTitle": "Pilih musik sendiri atau bekerja dengan Music Director.",
+      "waysTitle": "Pilih musik sendiri atau bekerja dengan Mia.",
       "waysDescription": "Mulai secara mandiri, serahkan pekerjaan berulang nanti, dan tinjau setiap rekomendasi sebelum diterapkan di lokasi.",
       "selfTitle": "Anda tetap memegang kendali",
       "selfText": "Jelajahi katalog, dengarkan pratinjau, buat jadwal, dan kendalikan pemutaran di setiap zona.",
-      "musicDirectorTitle": "Music Director bekerja bersama Anda",
+      "musicDirectorTitle": "Mia bekerja bersama Anda",
       "musicDirectorText": "Sistem mempelajari konteks bisnis, menjelaskan alasannya, dan dapat mengelola pekerjaan musik berkelanjutan saat diaktifkan.",
       "playersLabel": "Player",
       "playersTitle": "Gunakan perangkat yang sudah Anda miliki.",
@@ -721,9 +721,9 @@
         "volumeNote": "Perubahan volume yang dijelaskan di sini merupakan preset terjadwal atau integrasi sistem venue yang didukung—bukan pemantauan mikrofon terus-menerus."
       },
       "musicDirector": {
-        "eyebrow": "Music Director, dalam bahasa sederhana",
+        "eyebrow": "Mia, agen musik Anda",
         "title": "Minta hasilnya. Tinjau apa yang diberikan.",
-        "description": "Sampaikan kepada Music Director tentang zona, audiens, waktu, dan suasana yang diinginkan. Music Director dapat merekomendasikan musik dari katalog atau menyiapkan arah kreatif; Anda meninjau hasilnya sebelum musik diputar atau dimasukkan ke jadwal.",
+        "description": "Sampaikan kepada Mia dengan bahasa sederhana tentang zona, audiens, waktu, dan suasana yang diinginkan. Mia dapat merekomendasikan musik dari katalog atau menyiapkan arah kreatif; Anda meninjau hasilnya sebelum musik diputar atau dimasukkan ke jadwal.",
         "ready": "Siap menerima brief",
         "recommendation": "Rekomendasi siap diputar",
         "preview": "Dengarkan sampel",
@@ -922,8 +922,8 @@
             "a": "Tidak diperlukan perangkat keras player khusus. Beat Breeze berjalan di browser atau sebagai aplikasi pada perangkat yang sudah dimiliki venue, dan pemutarannya dapat digunakan offline."
           },
           {
-            "q": "Apa itu Music Director?",
-            "a": "Music Director mengubah brief dalam bahasa sederhana menjadi musik. Sampaikan zona, audiens, waktu, dan suasana yang diinginkan; Music Director dapat merekomendasikan musik dari katalog atau menyiapkan arah kreatif, dan Anda meninjau hasilnya sebelum musik diputar atau dimasukkan ke jadwal. Penelusuran manual selalu tersedia."
+            "q": "Apa itu Mia?",
+            "a": "Mia adalah agen musik di Beat Breeze yang mengubah brief dalam bahasa sederhana menjadi musik. Sampaikan zona, audiens, waktu, dan suasana yang diinginkan; Mia dapat merekomendasikan musik dari katalog atau menyiapkan arah kreatif, dan Anda meninjau hasilnya sebelum musik diputar atau dimasukkan ke jadwal. Penelusuran manual selalu tersedia."
           },
           {
             "q": "Apakah Beat Breeze bisa lebih dari sekadar musik?",
@@ -1015,7 +1015,7 @@
         "eyebrow": "Mesin Waktu Venue BMAsia",
         "title": "Jalani satu hari.",
         "highlight": "Lihat setiap titik interaksi merespons.",
-        "description": "Pilih jenis bisnis dan jelajahi tujuh momen jadwal. Setiap kartu adalah zona terpisah; musik, tingkat aktivasi, pratinjau, dan penjelasan Music Director berubah bersama.",
+        "description": "Pilih jenis bisnis dan jelajahi tujuh momen jadwal. Setiap kartu adalah zona terpisah; musik, tingkat aktivasi, pratinjau, dan penjelasan dari Mia, agen musik Anda, berubah bersama.",
         "machineLabel": "Pratinjau pengalaman venue langsung",
         "live": "Merespons langsung",
         "chooseVenue": "Pilih jenis bisnis",
@@ -1138,7 +1138,7 @@
         "title": "Pilih dunia musik",
         "highlight": "yang sesuai untuk bisnis Anda.",
         "description": "Beat Breeze memberi operator platform layanan mandiri yang cerdas. Soundtrack menghadirkan repertoar komersial yang dikenal dengan panduan BMAsia.",
-        "bbCore": "Zona · jadwal · Music Director",
+        "bbCore": "Zona · jadwal · Mia",
         "tryBeatBreeze": "Mulai uji coba Beat Breeze",
         "sybDiscLabel": "Didampingi BMAsia",
         "sybDiscText": "Musik yang dikenal untuk bisnis",
@@ -1194,7 +1194,7 @@
         "core": "BMAsia",
         "coreText": "Satu brief venue",
         "sound": {
-          "title": "Musik & Music Director",
+          "title": "Musik & Mia",
           "text": "Temukan, jadwalkan, dan segarkan suara venue."
         },
         "screens": {
@@ -1239,14 +1239,14 @@
         "playlist": "Deep House · mulai 19:00",
         "status": "Siap"
       },
-      "musicDirectorLabel": "Rekomendasi Music Director",
+      "musicDirectorLabel": "Rekomendasi Mia",
       "musicDirectorText": "Naikkan energi rooftop perlahan sebelum tamu tiba. Jaga lobi tetap tenang saat check-in paling ramai.",
       "reason": "Berdasarkan zona, waktu, energi, dan jadwal hari ini"
     },
     "beatBreezeLead": {
       "label": "Beat Breeze oleh BMAsia",
       "title": "Satu platform venue. Semua zona mengalir.",
-      "description": "Pilih musik sendiri atau biarkan Music Director membentuk hari. Jadwalkan dan kendalikan setiap player dari satu tempat.",
+      "description": "Pilih musik sendiri atau biarkan Mia membentuk hari. Jadwalkan dan kendalikan setiap player dari satu tempat.",
       "cta": "Jelajahi platform",
       "proof1": "Gratis 14 hari",
       "proof2": "Tanpa kartu jika disiapkan BMAsia",
@@ -1259,7 +1259,7 @@
       "step2Title": "Hubungkan player",
       "step2Text": "Gunakan browser atau pasang aplikasi di perangkat yang sudah ada.",
       "step3Title": "Gerakkan setiap zona",
-      "step3Text": "Pilih musik sendiri atau biarkan Music Director membuat rencana awal.",
+      "step3Text": "Pilih musik sendiri atau biarkan Mia membuat rencana awal.",
       "finalDescription": "Coba pengalaman musik lengkap selama 14 hari, tanpa perangkat khusus dan tanpa penyiapan yang lama. Minta BMAsia menyiapkan uji coba dan tidak perlu kartu. Uji coba mandiri di beatbreeze.io memerlukan kartu, tanpa biaya saat dimulai."
     },
     "alternative": {
@@ -1295,7 +1295,7 @@
         "tagline": "Musik bebas royalti sebagai jantung platform pengalaman venue yang fleksibel.",
         "feature1": "Katalog bebas royalti yang terus bertumbuh — berlisensi untuk bisnis",
         "feature2": "Cakupan lisensi dikonfirmasi untuk paket dan wilayah Anda",
-        "feature3": "Rekomendasi Music Director dengan alasan yang jelas",
+        "feature3": "Rekomendasi dari Mia, agen musik Anda, dengan alasan yang jelas",
         "feature4": "Dapat digunakan offline, penjadwalan multi-zona",
         "cta": "Jelajahi Beat Breeze"
       },
@@ -1576,7 +1576,7 @@
     "ourSolutions": {
       "sectionTitle": "Solusi Kami",
       "sybTagline": "Repertoar komersial yang dikenal — artis populer, impor Spotify, dan penyiapan dengan dukungan BMAsia",
-      "bbTagline": "Operasi musik cerdas — katalog terkurasi yang terus berkembang, Music Director, jadwal, dan kontrol zona langsung",
+      "bbTagline": "Operasi musik cerdas — katalog terkurasi yang terus berkembang, Mia (agen musik Anda), jadwal, dan kontrol zona langsung",
       "learnMore": "Lihat cara kerja proses BMAsia →"
     },
     "questions": {

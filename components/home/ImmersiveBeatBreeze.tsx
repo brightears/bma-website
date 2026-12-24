@@ -743,7 +743,7 @@ export function ImmersiveBeatBreeze() {
             </div>
           </div>
           <div className={styles.controllerTeaser}>
-            <VolumeControllerShowcase compact theme="neutral" product="beat-breeze" />
+            <VolumeControllerShowcase compact theme="beat" product="beat-breeze" />
           </div>
         </div>
       </section>

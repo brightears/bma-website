@@ -162,7 +162,7 @@ export function Header() {
                       href={local('/beat-breeze')}
                       label="Beat Breeze"
                       description={t('beatBreezeShort')}
-                      accent="orange"
+                      accent="aqua"
                       onClick={closeMenu}
                     />
                     <MobileProduct
@@ -346,8 +346,8 @@ function LoginLink({ href, icon: Icon, title, description }: { href: string; ico
   );
 }
 
-function MobileProduct({ href, label, description, accent, onClick }: { href: string; label: string; description: string; accent: 'orange' | 'plum'; onClick: () => void }) {
-  const palette = accent === 'orange' ? 'border-brand-orange/25 bg-brand-orange/[0.07]' : 'border-[#d6c2ff]/20 bg-[#d6c2ff]/[0.06]';
+function MobileProduct({ href, label, description, accent, onClick }: { href: string; label: string; description: string; accent: 'aqua' | 'plum'; onClick: () => void }) {
+  const palette = accent === 'aqua' ? 'border-[#6fe9dc]/25 bg-[#6fe9dc]/[0.06]' : 'border-[#d6c2ff]/20 bg-[#d6c2ff]/[0.06]';
   return (
     <Link href={href} onClick={onClick} className={`rounded-2xl border p-4 ${palette}`}>
       <strong className="block text-base text-white">{label}</strong>
