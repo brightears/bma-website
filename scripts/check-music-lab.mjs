@@ -2,7 +2,13 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { changeover, isCountdown, occasions, selectOccasion } from '../lib/music-lab.ts';
+import { changeover, isCountdown, occasions, redirectToFirstSong, selectOccasion } from '../lib/music-lab.ts';
+
+for (const query of ['', '?event=wedding&utm_source=ig%20stories&x=1&x=2']) {
+  const response = redirectToFirstSong(new URL('https://localhost:10000/th/first-song/' + query));
+  assert.equal(response.status, 307);
+  assert.equal(response.headers.get('Location'), '/en/first-song/' + query);
+}
 
 const boundary = Date.parse('2026-12-31T17:00:00Z');
 assert.equal(changeover, boundary);
