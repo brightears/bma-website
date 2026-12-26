@@ -1,5 +1,7 @@
 ---
-paths: components/forms/**/*.tsx, app/**/page.tsx
+paths:
+  - "components/forms/**/*.tsx"
+  - "app/**/page.tsx"
 ---
 
 # Form Implementation Patterns - BMAsia
