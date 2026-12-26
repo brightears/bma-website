@@ -1,5 +1,8 @@
 ---
-paths: **/*.tsx, styles/**/*.css, tailwind.config.*
+paths:
+  - "**/*.tsx"
+  - "styles/**/*.css"
+  - "tailwind.config.*"
 ---
 
 # Tailwind CSS Patterns - BMAsia

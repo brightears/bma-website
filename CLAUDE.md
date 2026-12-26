@@ -107,72 +107,19 @@ bma_website/
 | `/[locale]/music-design` | Tool | Iframe → bmasia_music_brief Render app (separate repo at ~/bmasia_music_brief) |
 | `/[locale]/solutions/[industry]` | Industry | 12 pages (hotels, restaurants, retail, bars, spas, cafes, malls, gyms, medical, offices, showrooms, events) via IndustryPageTemplate + industryData translations |
 
-## Internationalization (i18n)
+## Topic files
 
-### Supported Languages
-| Code | Language | Region |
-|------|----------|--------|
-| `en` | English | Default (all other countries) |
-| `th` | Thai | Thailand |
-| `vi` | Vietnamese | Vietnam |
-| `ms` | Malay | Malaysia |
-| `id` | Indonesian | Indonesia |
-| `ko` | Korean | South Korea |
-| `ja` | Japanese | Japan |
-| `zh` | Simplified Chinese | China, Singapore |
+These load by themselves when you open a matching file. For a question or a plan, read the file first.
 
-### URL Structure
-All pages use locale prefix: `/en/`, `/th/`, `/vi/`, etc.
-- Homepage: `bmasiamusic.com/en/`
-- Subpages: `bmasiamusic.com/th/how-it-works/`
+| Topic | File |
+|---|---|
+| Any visible text: 8 languages, all of it in `messages/*.json` | `.claude/rules/translations.md` |
+| Images and client logos | `.claude/rules/images-and-logos.md` |
+| Website chat | `.claude/rules/website-chat.md` |
+| Google, AI search, sitemap, structured data | `.claude/rules/search-and-ai-visibility.md` |
+| What changed up to August 2026 | `docs/site-history.md` |
 
-### Language Detection
-1. URL locale prefix (explicit user choice)
-2. Cookie preference (returning visitors)
-3. Accept-Language header (browser preference)
-4. Default to English
-
-### Key Files
-- `lib/i18n-config.ts` - Locale configuration and language mapping
-- `i18n.ts` - next-intl request configuration
-- `middleware.ts` - Language detection and routing
-- `messages/*.json` - Translation files (~200 strings each)
-- `components/layout/LanguageSwitcher.tsx` - Language dropdown
-
-### Adding Translations
-1. Create/edit `messages/[locale].json`
-2. Use same structure as `messages/en.json`
-3. Product names stay in English (Soundtrack Your Brand, Beat Breeze)
-
-### Using Translations in Components
-```tsx
-'use client';
-import { useTranslations } from 'next-intl';
-
-export function MyComponent() {
-  const t = useTranslations('sectionName');
-  return <h1>{t('title')}</h1>;
-}
-```
-
-### Status (Updated Apr 11, 2026)
-- **Infrastructure**: Complete (next-intl v4.6.1)
-- **All 8 languages**: Complete (~900 leaf keys per locale file — grew from ~200 after Apr 10-11 translation wave)
-- **Component integration**: Complete — all pages use `useTranslations()`
-- **Page translation coverage**: Homepage, Licensing, How It Works, Quotation, Soundtrack Your Brand, Beat Breeze, Footer, all 12 solutions/industry pages via IndustryPageTemplate
-- **Form translations**: Complete (InquiryForm, QuotationForm)
-- **SEO metadata**: Translated titles, descriptions, OG tags per locale
-- **Sitemap**: Dynamic with hreflang alternates (includes SYB + BB pages)
-- **Mobile language switcher**: Dropdown opens upward on mobile; rendered via Portal
-- **Translation pattern**: Each major page has its own top-level namespace (e.g. `homePage`, `licensingPage`, `soundtrackPage`, `beatBreezePage`, `howItWorksPage`, `quotationPage`, `industryData`, `industryTemplate`). Brand names (Soundtrack Your Brand, Beat Breeze, BMAsia), research author names, and technical acronyms always kept in English.
-
-### Translator workflow
-When adding new translated content:
-1. Add the English keys to `messages/en.json` under a namespace
-2. Export just the new block to `/tmp/translation_source_<name>.json`
-3. Launch 7 parallel Opus 4.6 subagents (one per locale: th, vi, ms, id, ko, ja, zh) with strict rules about preserving structure, protecting brand names, and handling concatenated sentence fragments (`title` + `titleHighlight` etc.)
-4. Validate structure parity via Python, then merge into `messages/{locale}.json` files
-5. Refactor the page component to use `useTranslations('namespace')`
+New or changed text goes into all 8 languages. Product names and "BMAsia" stay in English.
 
 ## Forms
 
@@ -187,93 +134,6 @@ Both forms use API routes with Prisma (database) + email notifications. Honeypot
 - **Fields**: First Name, Last Name, Email, Country, Company Name, Company Address, Preferred Solution (dropdown), Number of Zones
 - **API Route**: `app/api/quotation/route.ts`
 - **Component**: `components/forms/QuotationForm.tsx`
-
-## Client Logos Section
-
-### Overview
-Subtle "Trusted by industry leaders" section displaying monochrome client logos on the landing page. Located between SmartFeatures and Calendly sections.
-
-### Component
-`components/sections/ClientLogos.tsx`
-
-### Current Logos (10 total, 2 rows of 5)
-| Logo | File | Industry |
-|------|------|----------|
-| Accor | accor-seeklogo.png | Hospitality |
-| The North Face | The-North-Face-Logo.png | Retail |
-| Tim Hortons | tim-hortons-seeklogo.png | F&B |
-| DBS | dbs-logo.svg | Finance |
-| TUI | TUI_Logo_2016.svg.png | Travel |
-| Hyatt | hyatt-seeklogo.png | Hospitality |
-| JLL | JLL_logo.svg | Real Estate |
-| Hilton | hilton-hotels-seeklogo.png | Hospitality |
-| Centara | centara-hotels-resorts-seeklogo.png | Hospitality |
-| Minor Hotels | minor-hotels-seeklogo.png | Hospitality |
-
-### Technical Implementation
-- **Monochrome Filter**: `filter: 'grayscale(100%) brightness(0) invert(1)'` converts any logo to white
-- **Opacity**: 0.5 for subtle appearance
-- **Grid**: 5 columns desktop, 3 tablet, 2 mobile
-- **Logo Requirements**: MUST have transparent background (solid backgrounds become gray boxes with the invert filter)
-
-### Adding/Replacing Logos
-1. Download transparent PNG/SVG from SeekLogo, Wikipedia, or brand press kits
-2. Save to `public/images/logos/`
-3. Update `CLIENTS` array in `ClientLogos.tsx`
-4. Build with `NODE_ENV=production npm run build` (required to avoid Next.js 16 global-error issue)
-
-### Special Case: DBS Logo
-The DBS logo has a white star cutout that becomes invisible with the monochrome filter. A custom SVG (`dbs-logo.svg`) was created with the white background polygon removed, so the star appears as a transparent cutout showing the page background.
-
-## Hero & Section Images
-
-### Overview
-AI-generated images (Google Gemini) used throughout the site for visual impact. All images optimized to WebP format for performance.
-
-### Image Files (`public/images/`)
-| File | Size | Used On | Description |
-|------|------|---------|-------------|
-| `hero-lounge.webp` | 142 KB | Homepage | Dark hotel lounge with orange ceiling glow |
-| `hero-restaurant.webp` | 189 KB | How It Works | Restaurant with amber pendant lights |
-| `hero-abstract.webp` | 162 KB | Licensing | Abstract orange soundwave on dark navy |
-| `hero-spa.webp` | ~150 KB | Quotation | Luxury spa setting with relaxing atmosphere |
-| `about-studio.webp` | 34 KB | Homepage (About) | Music studio control room |
-| `product-soundtrack.webp` | 41 KB | Homepage (Products) | Tablet with music interface in restaurant |
-| `product-beatbreeze.webp` | 49 KB | Homepage (Products) | Speaker in cafe setting |
-| `og-image.jpg` | ~200 KB | Social sharing | Hotel lounge with logo and tagline (1200x630) |
-
-### Implementation Pattern
-```tsx
-// Hero background with gradient overlay
-<Image
-  src="/images/hero-lounge.webp"
-  alt=""
-  fill
-  priority
-  className="object-cover opacity-60"
-  sizes="100vw"
-/>
-<div className="absolute inset-0 bg-gradient-to-b from-brand-dark/60 via-brand-navy/40 to-brand-dark/80" />
-```
-
-### Image Optimization Workflow
-1. Generate images via Google Gemini (or other AI tools)
-2. Save PNG to `public/images/`
-3. Resize with `sips -Z [width] [filename].png` (1920px for hero, 800px for sections)
-4. Convert to WebP: `cwebp -q 85 [filename].png -o [filename].webp`
-5. Use WebP version in code, keep PNG as backup
-
-### Opacity & Overlay Guidelines
-- **Hero images**: 50-60% opacity + gradient overlay for text readability
-- **Section images**: Use `aspect-[16/9]` for wide shots, `aspect-[4/3]` for taller
-- **Product cards**: Include gradient fade at bottom (`bg-gradient-to-t from-black/60`)
-
-### Hero Image Alt Text
-All hero images include descriptive alt text for accessibility:
-- Homepage: "Elegant hotel lounge with warm ambient lighting"
-- How It Works: "Modern restaurant interior with sophisticated ambiance"
-- Licensing: "Abstract sound wave visualization representing music licensing"
-- Quotation: "Luxury spa setting with relaxing atmosphere"
 
 ## Design Patterns
 
@@ -336,15 +196,15 @@ return (
 Applied to mobile nav menu in `components/layout/Header.tsx` (commit c903037, 11.04.2026). Same pattern required for any future drawer/modal/overlay in the site. Full details in the BMAsia-Emails memory file `reference_ios_safari_fixed_bugs.md`.
 - Transition: 300ms smooth animation between states
 
-## Deployment Workflow
+## How a change goes live
 
-**IMPORTANT: Never run dev server, builds, or tests locally. Always push to GitHub and deploy on Render.**
+1. Work on a branch in its own worktree and open a pull request against `main`.
+2. This repository has no automatic checks yet. Before asking for a merge, run `npm run lint` and
+   `NODE_ENV=production npm run build` once, so a broken build shows before the merge.
+3. Norbert approves each merge. **Merging to `main` puts the site live**, so never push to `main`.
+4. After the deploy, check the page on https://bmasiamusic.com, on a phone size too.
 
-1. Make code changes
-2. Commit to main branch
-3. Push to GitHub
-4. Render auto-deploys from GitHub
-5. Verify on live site: https://bmasiamusic.com
+This repository is public: no passwords, keys or customer data in files, commits or pull requests.
 
 ### DNS Configuration
 - **Domain**: bmasiamusic.com (managed at GoDaddy)
@@ -361,82 +221,6 @@ Production environment variables are configured on Render dashboard.
 - **seo-auditor**: Audit pages for SEO, performance, accessibility
 - **test-writer**: Generate comprehensive tests for components, API routes, forms (Vitest/Jest + Testing Library)
 - **performance-auditor**: Analyze bundle size, Core Web Vitals, image optimization, render performance
-
-## AI Chat Interface (HeroChat)
-
-### Overview
-Prominent AI chat interface in the Hero section, powered by ElevenLabs Conversational AI. Uses the same agent as the WhatsApp integration. Text-only for Phase 1.
-
-### Components (`components/chat/`)
-| Component | Description |
-|-----------|-------------|
-| `HeroChat.tsx` | Main container with ElevenLabs integration |
-| `ChatInput.tsx` | Text input with send button |
-| `ChatMessages.tsx` | Expandable conversation panel |
-| `QuickActions.tsx` | Suggestion buttons (compare, licensing, technical) |
-| `index.ts` | Barrel export |
-
-### ElevenLabs Integration
-- **SDK**: `@elevenlabs/react` with `useConversation` hook
-- **Mode**: `textOnly: true` (no audio processing)
-- **Agent ID**: `agent_8501kesasj5fe8b8rm6nnxcvn4kb` (same as WhatsApp)
-- **Config**: `lib/constants.ts` → `ELEVENLABS.agentId`
-- **Environment Variable**: `NEXT_PUBLIC_ELEVENLABS_AGENT_ID`
-
-### Features
-- Glassmorphism styling matching site aesthetic
-- Quick action buttons inside chat panel (not in hero - avoids redundancy with main CTAs)
-- Expandable message panel with auto-scroll
-- Welcome message with quick actions on first focus
-- Locale passed to agent for multilingual support
-- Error handling with retry capability
-- **Lead capture**: Detects when AI collects customer email during conversation (progressive profiling) and sends notification to `bma_messenger_hub`
-- **Escalation modal**: When AI triggers escalation, modal collects customer contact info for human follow-up
-
-### UI States
-**Collapsed (Default)** - Clean hero with only chat input:
-```
-┌───────────────────────────────────────────────────┐
-│  Ask anything about our music solutions...    ➤  │
-└───────────────────────────────────────────────────┘
-```
-
-**Expanded (On Focus)** - Welcome with quick actions:
-```
-┌───────────────────────────────────────────────────┐
-│  BMAsia AI Assistant                        ─ ✕  │
-├───────────────────────────────────────────────────┤
-│  Hi! I can help you with:                        │
-│  [ Compare solutions ] [ How licensing works ] [ Technical help ]
-│  Or ask me anything!                             │
-├───────────────────────────────────────────────────┤
-│  Type your message...                         ➤  │
-└───────────────────────────────────────────────────┘
-```
-
-**Conversation Active** - Quick actions disappear:
-```
-┌───────────────────────────────────────────────────┐
-│  BMAsia AI Assistant                        ─ ✕  │
-├───────────────────────────────────────────────────┤
-│  Agent: Great question! Our pricing depends...   │
-│                        You: How much does it cost │
-├───────────────────────────────────────────────────┤
-│  Type your message...                         ➤  │
-└───────────────────────────────────────────────────┘
-```
-
-### Translations
-All 8 language files include `chat` namespace with:
-- `placeholder`, `send`, `assistantName`, `minimize`, `close`
-- `quickActions.*` - Button labels
-- `quickActionMessages.*` - Pre-defined messages sent when buttons clicked
-- `status.*` - Connection states
-- `errors.*` - Error messages
-- `welcomeMessage`, `welcomePrompt`, `orAskAnything` - Welcome state strings
-
-### Phase 2 (Planned)
-Voice input/output using cheaper alternatives (Fish Audio or ChatterboxTTS).
 
 ## Key Integrations
 - **ElevenLabs Conversational AI**: AI chat in Hero section
@@ -455,68 +239,3 @@ Voice input/output using cheaper alternatives (Fish Audio or ChatterboxTTS).
 - **Google Search Console**: Sitemap submitted, 32 pages discovered (8 locales × 4 pages)
 - **Database**: PostgreSQL on Render (form submissions stored via Prisma)
 - **Email**: Notifications sent via configured email service
-
-## SEO Status (Updated Jan 2, 2025)
-- **Score**: 82/100 (Dec 2024 audit)
-- **Pages indexed**: 32 (8 locales × 4 pages)
-- **Canonical URL**: Set per locale (`/en/`, `/th/`, etc.)
-- **hreflang**: All pages have alternates pointing to all 8 language versions
-- **Meta titles/descriptions**: Translated per locale
-- **OG tags**: Translated per locale with proper locale codes (en_US, zh_CN, ja_JP, etc.)
-- **OG Image**: `og-image.jpg` (1200x630) - hotel lounge with logo/tagline
-- **Structured data**:
-  - Organization schema (JSON-LD) on all pages (translated descriptions)
-  - BreadcrumbList schema on subpages (translated labels)
-- **Sitemap**: Dynamic `/sitemap.xml` with 32 URLs and hreflang alternates
-- **Google Search Console**: Sitemap resubmitted Dec 31, 2024 - 32 pages discovered
-- **Image SEO**: All hero images have descriptive alt text
-
-### Social Sharing Preview Testing
-- **Facebook**: https://developers.facebook.com/tools/debug/
-- **Twitter**: https://cards-dev.twitter.com/validator
-- **LinkedIn**: https://www.linkedin.com/post-inspector/
-
-## AI / Answer-Engine Readiness (Aug 11, 2026)
-
-Playbook adapted from the Beat Breeze agent-web work (see `research/agent-web-readiness-202608.md` in the ACE Music Player repo — fact-checked findings: AI crawlers don't execute JS, comparison content + structured data + SSR-parseable facts feed AI answers; llms.txt is cheap insurance; pay-per-crawl/x402 not actionable).
-
-- **Serving** (DNS-verified Aug 12, 2026): bmasiamusic.com is **not on a customer Cloudflare zone**. Nameservers are registrar DNS (domaincontrol.com) pointing straight to Render; the `server: cloudflare` response header comes from **Render's built-in Cloudflare CDN**, which Render manages. There is no Cloudflare dashboard or AI Crawl Control for this domain (Norbert's only Cloudflare zone is beatbreeze.io), and Cloudflare's AI-crawler default changes do not apply here. The effective crawler policy is the repo's `public/robots.txt`. All major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, CCBot, Google-Extended, Bytespider) receive HTTP 200.
-- **robots.txt** (`public/robots.txt`): permissive, with `Content-Signal: search=yes, ai-input=yes, ai-train=yes` (contentsignals.org), Disallow on `/api/`, `/admin`, `/login` (proxied back-office app).
-- **llms.txt** (`app/llms.txt/route.ts`): force-static route composed from `messages/en.json` + `lib/constants.ts` so it can't drift from site copy. English-only by design (AI engines cite English pages; +122% ChatGPT citations for /en/ sites). Format follows llmstxt.org: free markdown (product comparison, buyer Q&A) before the first H2; H2 sections are strict link lists.
-- **JSON-LD**: Organization (@id `/#organization`, enriched with brand → Beat Breeze, knowsAbout, slogan, availableLanguage) + WebSite in one @graph on every page (`app/[locale]/layout.tsx`); Service + BreadcrumbList on `/soundtrack-your-brand` and `/beat-breeze` layouts; BreadcrumbList on `/licensing`; Service + BreadcrumbList on all 12 solutions pages (pre-existing, `lib/industry-metadata.tsx`).
-- **Visible FAQ + FAQPage schema**: `/soundtrack-your-brand`, `/beat-breeze` and `/licensing` each carry a visible FAQ accordion (`components/sections/FaqSection.tsx`, translation namespaces `soundtrackPage.redesign.faq`, `beatBreezePage.redesign.faq`, `licensingPage.faq`) plus FAQPage JSON-LD emitted in the page layout from the same keys. Answers stay mounted in the server-rendered HTML (CSS-only collapse) so non-JS AI crawlers read them; FAQPage schema must always mirror visible on-page Q&A (Google policy) — never add it to a page without a visible FAQ.
-- **Known gaps (deliberate/pending)**: no public pricing in HTML (quotation-based business model — AI engines cannot cite prices); `/music-design` is a retired page that redirects to `/quotation` (correctly absent from sitemap).
-- **AI crawlers do not render JavaScript** (Gemini via Googlebot is the only exception): any fact AI should know must be in server-rendered HTML, never behind client-only toggles/accordions.
-
-## Recent Changes
-
-### Aug 11, 2026
-- **Visible FAQ sections + FAQPage JSON-LD** on `/soundtrack-your-brand` (8 Q&A), `/beat-breeze` (8) and `/licensing` (7). New shared `components/sections/FaqSection.tsx` accordion (accent-themeable per page, answers always in SSR HTML, CSS grid-rows collapse, WAI-ARIA accordion semantics). Content grounded in existing site copy and the llms.txt buyer Q&A; translated to all 8 locales via 7 parallel Opus translator subagents; FAQPage schema emitted in each page layout from the same translation keys.
-
-### Apr 10–11, 2026
-- **Massive i18n expansion — ~900 leaf keys × 8 locales** (~7,200 translated strings total). Added `homePage`, `licensingPage`, `howItWorksPage`, `quotationPage`, `soundtrackPage`, `beatBreezePage`, `industryData`, `industryTemplate` namespaces. Refactored all page components to use `useTranslations()`. Delivered via parallel Opus 4.6 translator subagents (7 per page, validated for structure parity before merge). Commits: `d24314b`, `e249ecf`, `7e67fde`, `e1ec23e`.
-- **New product pages**: `/[locale]/soundtrack-your-brand` and `/[locale]/beat-breeze`. Full editorial pages with hero, value props, features, integrations, licensing clarity, devices, trial, support, FAQ, final CTA.
-- **Homepage rewire**: "Explore Soundtrack" / "Explore Beat Breeze" buttons now link to the new product pages (commit `d5d8a53`). Added both to `sitemap.ts` with 0.95 priority.
-- **Full solutions/industry system**: `IndustryPageTemplate` now takes a typed `IndustryConfig` prop and reads all content from `industryData.<slug>` translations. `lib/industry-data.ts` simplified to a config map of non-translatable bits (images, counts). 12 pages (hotels, restaurants, retail, bars, spas, cafes, malls, gyms, medical, offices, showrooms, events).
-- **Mobile nav React Portal fix** (commit `c903037`): Root cause was `position:fixed` nav panel inside `position:fixed` header with framer-motion transforms — iOS Safari dropped the background paint. Fixed by rendering the panel via `createPortal(menu, document.body)` with an SSR-safe `isMounted` gate. See "Mobile Full-Screen Modals / Drawers" section above for the pattern.
-- **Footer i18n**: Privacy Policy, Cookie Policy, Terms of Service, "All rights reserved" translated across all 8 locales.
-
-### Jan 24, 2025
-- **Added progressive profiling / lead capture**: Website chat now detects when AI collects customer email (e.g., "Got it, I've noted john@example.com") and sends lead notification to `bma_messenger_hub`. Patterns handle curly/straight apostrophes. Files: `ChatContext.tsx`, `app/api/chat-lead-capture/route.ts`.
-- **Added WhatsApp escalation acknowledgment**: When WhatsApp customer is escalated, they immediately receive a message setting time expectations (different for business hours vs after hours). Prevents customers waiting in silence. File: `bma_messenger_hub/src/index-simple.js`.
-- **ElevenLabs agent prompt v2.9**: Multiple fixes - clearer pricing table, "soundtrack" recognition, one-question rule with forbidden patterns, fixed double escalation message.
-- **Replaced redundant quick action topics**: Changed "Get pricing" → "Compare solutions" (Layers icon) and "Book a demo" → "How licensing works" (FileText icon). These educational topics complement rather than duplicate the main CTA buttons ("Get a Quote" / "Book Free Demo"). Updated all 8 translation files.
-
-### Jan 23, 2025
-- **Added AI Chat Interface (HeroChat)**: Prominent AI chat powered by ElevenLabs in Hero section. Features text input, expandable message panel, and multilingual support. Uses same agent as WhatsApp (`agent_8501kesasj5fe8b8rm6nnxcvn4kb`). Components: `components/chat/` (HeroChat, ChatInput, ChatMessages, QuickActions). Translations added to all 8 language files.
-- **UX Refinement - Quick Actions Inside Chat Panel**: Moved quick action buttons from hero section into chat panel to eliminate redundancy with main CTAs ("Get a Quote" / "Book Free Demo"). Quick actions now appear as welcome message when user focuses on chat input. Matches industry patterns (Intercom/Drift/HubSpot).
-- **Added Render MCP Server**: Configured Render API access via MCP for deployment monitoring. Command: `claude mcp add --transport http render https://mcp.render.com/mcp --header "Authorization: Bearer <API_KEY>"`
-
-### Jan 10, 2025
-- **Added Apollo.io website tracker**: Integrated Apollo.io visitor tracking script for lead identification. Script added to `app/[locale]/layout.tsx` with preconnect hint for faster loading.
-
-### Jan 3, 2025
-- **Fixed Beat Breeze platform availability**: Removed iOS from Beat Breeze platforms in `ProductCards.tsx`. Beat Breeze is only available on Android and Windows. Soundtrack Your Brand remains on iOS, Android, and Windows.
-
-### Jan 2, 2025
-- **Fixed mobile language switcher**: Dropdown was cut off on iPhone when opened at bottom of mobile menu. Added `openDirection` prop to `LanguageSwitcher.tsx` - desktop opens downward (default), mobile opens upward. All 8 languages now visible on mobile.

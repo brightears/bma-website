@@ -1,5 +1,7 @@
 ---
-paths: app/**/*.tsx, components/**/*.tsx
+paths:
+  - "app/**/*.tsx"
+  - "components/**/*.tsx"
 ---
 
 # Next.js 14 Patterns
