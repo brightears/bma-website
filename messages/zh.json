@@ -647,12 +647,12 @@
       "zonesReady": "{count} 个区域已就绪",
       "explainable": "建议可解释",
       "waysLabel": "一个系统，两种运营方式",
-      "waysTitle": "自己选择音乐，或与 Music Director 协作。",
+      "waysTitle": "自己选择音乐，或与 Mia 协作。",
       "waysDescription": "先自行上手，之后把重复工作交给系统，并在任何建议改变场所音乐前进行审核。",
       "selfTitle": "您始终掌握控制权",
       "selfText": "浏览曲库、试听音乐、建立排期，并控制每个区域的播放。",
-      "musicDirectorTitle": "Music Director 与您协同工作",
-      "musicDirectorText": "它会学习业务背景、解释推荐理由，并在启用后持续管理音乐运营。",
+      "musicDirectorTitle": "Mia 与您协同工作",
+      "musicDirectorText": "Mia 会学习业务背景、解释推荐理由，并在启用后持续管理音乐运营。",
       "playersLabel": "播放器",
       "playersTitle": "直接使用您已有的设备。",
       "mobile": "iPhone、iPad 与 Android",
@@ -721,9 +721,9 @@
         "volumeNote": "此处所述的音量变化是定时预设或受支持的场所系统集成，并非持续通过麦克风监听。"
       },
       "musicDirector": {
-        "eyebrow": "用简单语言使用 Music Director",
+        "eyebrow": "Mia，您的音乐智能助理",
         "title": "提出想要的结果，再审核系统给出的方案。",
-        "description": "告诉 Music Director 分区、受众、时间与期望感受。它可推荐曲库音乐或准备创意方向；在内容播放或加入排期前，您可以先预览结果。",
+        "description": "用简单语言告诉 Mia 分区、受众、时间与期望感受。Mia 可推荐曲库音乐或准备创意方向；在内容播放或加入排期前，您可以先预览结果。",
         "ready": "可以接收需求",
         "recommendation": "可播放的建议",
         "preview": "试听样本",
@@ -824,7 +824,7 @@
         "eyebrow": "不只是音乐播放器",
         "title": "围绕音乐打造完整场所世界。",
         "description": "Beat Breeze 可协调宾客在场所中接触到的媒体与信息，让它们不是彼此割裂的附加项，而是同一运营计划的一部分。",
-        "musicCreation": { "label": "音乐方向", "value": "AI + 真人", "title": "创作一首音乐，或从精选曲库开始", "text": "使用 BMAsia 音乐创作模块生成原创音乐，浏览 Beat Breeze 曲库，或在适用项目中加入由真人创作的 Epidemic Sound 音乐，并在播放前审核。" },
+        "musicCreation": { "label": "音乐方向", "value": "AI + 真人", "title": "创作一首音乐，或从精选曲库开始", "text": "使用 BMAsia 音乐创作模块生成原创音乐，浏览 Beat Breeze 曲库，或选用所有套餐均已包含、由真人创作的 Epidemic Sound 音乐，并在播放前审核。" },
         "screens": {
           "label": "屏幕与电视",
           "title": "视觉循环、幻灯片与场所频道",
@@ -922,8 +922,8 @@
             "a": "无需专用播放器硬件。Beat Breeze 可在浏览器中运行，也可作为应用安装在场所现有的设备上，并支持离线播放。"
           },
           {
-            "q": "Music Director 是什么？",
-            "a": "Music Director 能把简单语言描述的需求转化为音乐。告诉它分区、受众、时间与期望感受；它可以推荐曲库音乐或准备创意方向，而在任何内容播放或加入排期之前，您都可以先预览结果。整个过程中，手动浏览曲库始终可用。"
+            "q": "Mia 是什么？",
+            "a": "Mia 是 Beat Breeze 的音乐智能助理，能把简单语言描述的需求转化为音乐。告诉 Mia 分区、受众、时间与期望感受；Mia 可以推荐曲库音乐或准备创意方向，而在任何内容播放或加入排期之前，您都可以先预览结果。整个过程中，手动浏览曲库始终可用。"
           },
           {
             "q": "Beat Breeze 除了音乐还能做什么？",
@@ -1015,7 +1015,7 @@
         "eyebrow": "五分钟即可获得启发",
         "title": "走过完整一天。",
         "highlight": "观察每个触点如何响应。",
-        "description": "选择业态并浏览七个排程时刻。每张卡片代表一个独立区域；音乐、活跃度、试听与 Music Director 说明会同步变化。",
+        "description": "选择业态并浏览七个排程时刻。每张卡片代表一个独立区域；音乐、活跃度、试听与您的音乐智能助理 Mia 的说明会同步变化。",
         "machineLabel": "实时场所体验模拟",
         "live": "实时响应中",
         "chooseVenue": "选择业务类型",
@@ -1196,7 +1196,7 @@
         "title": "选择适合您业务的",
         "highlight": "音乐世界。",
         "description": "Beat Breeze 为运营人员提供智能自助平台；Soundtrack 则在 BMAsia 指导下带来耳熟能详的商业音乐。",
-        "bbCore": "分区 · 排期 · Music Director",
+        "bbCore": "分区 · 排期 · Mia",
         "tryBeatBreeze": "开始 Beat Breeze 试用",
         "sybDiscLabel": "BMAsia 协助服务",
         "sybDiscText": "适合商业场所的知名音乐",
@@ -1239,14 +1239,14 @@
         "playlist": "Deep House · 19:00 开始",
         "status": "就绪"
       },
-      "musicDirectorLabel": "Music Director 建议",
+      "musicDirectorLabel": "Mia 建议",
       "musicDirectorText": "客人到达前温和提升屋顶区域的能量；入住高峰时保持大堂平静。",
       "reason": "基于区域、时间、能量和今日排程"
     },
     "beatBreezeLead": {
       "label": "BMAsia 出品 Beat Breeze",
       "title": "一个场所平台，让每个区域保持节奏。",
-      "description": "自行选曲或让 Music Director 安排全天氛围。在一个地方排程并控制所有播放器。",
+      "description": "自行选曲或让 Mia 安排全天氛围。在一个地方排程并控制所有播放器。",
       "cta": "了解平台",
       "proof1": "免费 14 天",
       "proof2": "由 BMAsia 开通无需信用卡",
@@ -1259,7 +1259,7 @@
       "step2Title": "连接播放器",
       "step2Text": "使用浏览器或在现有设备上安装应用。",
       "step3Title": "启动每个区域",
-      "step3Text": "自行选曲或让 Music Director 创建初始方案。",
+      "step3Text": "自行选曲或让 Mia 创建初始方案。",
       "finalDescription": "无需专用盒子或复杂设置，即可完整体验 14 天音乐服务。请 BMAsia 为您安排试用，无需信用卡；在 beatbreeze.io 自助开通试用需要绑定信用卡，但开始时不会收费。"
     },
     "alternative": {
@@ -1295,7 +1295,7 @@
         "tagline": "全授权背景音乐 — 零烦恼。",
         "feature1": "持续增长的免版税曲库 — 已获商业使用授权",
         "feature2": "无需向版权集体管理组织付费，无合规文书",
-        "feature3": "Music Director 提供可解释的建议",
+        "feature3": "您的音乐智能助理 Mia 提供可解释的建议",
         "feature4": "支持离线播放与多区域排程",
         "cta": "了解 Beat Breeze"
       },
@@ -1576,7 +1576,7 @@
     "ourSolutions": {
       "sectionTitle": "我们的解决方案",
       "sybTagline": "知名商业曲库——熟悉的艺人、Spotify 导入与 BMAsia 协助配置",
-      "bbTagline": "智能音乐运营——不断扩充的精选曲库、Music Director、排期与实时分区控制",
+      "bbTagline": "智能音乐运营——不断扩充的精选曲库、您的音乐智能助理 Mia、排期与实时分区控制",
       "learnMore": "了解 BMAsia 的服务流程 →"
     },
     "questions": {

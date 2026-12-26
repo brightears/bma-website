@@ -647,11 +647,11 @@
       "zonesReady": "{count} zon sedia",
       "explainable": "Boleh dijelaskan",
       "waysLabel": "Satu sistem, dua cara bekerja",
-      "waysTitle": "Pilih muzik sendiri atau bekerjasama dengan Music Director.",
+      "waysTitle": "Pilih muzik sendiri atau bekerjasama dengan Mia.",
       "waysDescription": "Mulakan secara kendiri, serahkan kerja berulang kemudian, dan semak setiap cadangan sebelum ia mengubah suasana lokasi.",
       "selfTitle": "Anda kekal mengawal",
       "selfText": "Teroka katalog, dengar pratonton, bina jadual dan kawal main balik di setiap zon.",
-      "musicDirectorTitle": "Music Director bekerja bersama anda",
+      "musicDirectorTitle": "Mia bekerja bersama anda",
       "musicDirectorText": "Ia mempelajari konteks perniagaan, menerangkan sebabnya dan boleh mengurus kerja muzik berterusan apabila diaktifkan.",
       "playersLabel": "Pemain",
       "playersTitle": "Gunakan peranti yang anda sudah miliki.",
@@ -721,9 +721,9 @@
         "volumeNote": "Perubahan volum yang diterangkan di sini ialah pratetap berjadual atau integrasi sistem venue yang disokong—bukan pendengaran mikrofon berterusan."
       },
       "musicDirector": {
-        "eyebrow": "Music Director, dalam bahasa mudah",
+        "eyebrow": "Mia, ejen muzik anda",
         "title": "Minta hasil. Semak apa yang diterima.",
-        "description": "Beritahu Music Director tentang zon, audiens, waktu dan perasaan yang diingini. Ia boleh mengesyorkan muzik katalog atau menyediakan arah kreatif; anda mempratonton hasil sebelum apa-apa dimainkan atau dimasukkan dalam jadual.",
+        "description": "Beritahu Mia dalam bahasa mudah tentang zon, audiens, waktu dan perasaan yang diingini. Mia boleh mengesyorkan muzik katalog atau menyediakan arah kreatif; anda mempratonton hasil sebelum apa-apa dimainkan atau dimasukkan dalam jadual.",
         "ready": "Sedia menerima taklimat",
         "recommendation": "Cadangan yang boleh dimainkan",
         "preview": "Dengar sampel",
@@ -833,7 +833,7 @@
           "label": "Arah muzik",
           "value": "AI + manusia",
           "title": "Gubah lagu atau mulakan dengan katalog terpilih",
-          "text": "Cipta lagu asal dengan modul penciptaan muzik BMAsia, terokai muzik Beat Breeze atau tambah muzik ciptaan manusia daripada Epidemic Sound untuk pelaksanaan yang layak—kemudian semak sebelum dimainkan."
+          "text": "Cipta lagu asal dengan modul penciptaan muzik BMAsia, terokai muzik Beat Breeze atau pilih muzik ciptaan manusia daripada Epidemic Sound yang termasuk dalam setiap pelan. Semak sebelum dimainkan."
         },
         "screens": {
           "label": "Skrin dan TV",
@@ -941,8 +941,8 @@
             "a": "Tiada perkakasan pemain khas diperlukan. Beat Breeze berjalan dalam pelayar atau sebagai aplikasi pada peranti yang venue sudah miliki, dan main balik mampu dilakukan di luar talian."
           },
           {
-            "q": "Apakah itu Music Director?",
-            "a": "Music Director menukar taklimat dalam bahasa mudah kepada muzik. Beritahu ia tentang zon, audiens, waktu dan perasaan yang diingini; ia boleh mengesyorkan muzik katalog atau menyediakan arah kreatif, dan anda mempratonton hasilnya sebelum apa-apa dimainkan atau dimasukkan dalam jadual. Pelayaran manual sentiasa tersedia sepanjang masa."
+            "q": "Apakah itu Mia?",
+            "a": "Mia ialah ejen muzik dalam Beat Breeze yang menukar taklimat dalam bahasa mudah kepada muzik. Beritahu Mia tentang zon, audiens, waktu dan perasaan yang diingini; Mia boleh mengesyorkan muzik katalog atau menyediakan arah kreatif, dan anda mempratonton hasilnya sebelum apa-apa dimainkan atau dimasukkan dalam jadual. Pelayaran manual sentiasa tersedia sepanjang masa."
           },
           {
             "q": "Bolehkah Beat Breeze melakukan lebih daripada muzik?",
@@ -1043,7 +1043,7 @@
         "eyebrow": "Pengalaman lima minit yang berguna",
         "title": "Jalani satu hari.",
         "highlight": "Lihat setiap titik sentuh bertindak balas.",
-        "description": "Pilih jenis perniagaan dan lalui tujuh detik jadual. Setiap kad ialah zon berasingan; muzik, pengaktifan, pratonton dan penjelasan Music Director berubah bersama.",
+        "description": "Pilih jenis perniagaan dan lalui tujuh detik jadual. Setiap kad ialah zon berasingan; muzik, pengaktifan, pratonton dan penjelasan Mia, ejen muzik anda, berubah bersama.",
         "machineLabel": "Simulasi pengalaman tempat secara langsung",
         "live": "Bertindak balas langsung",
         "chooseVenue": "Pilih jenis perniagaan",
@@ -1165,7 +1165,7 @@
         "core": "Beat Breeze",
         "coreText": "Satu ringkasan tempat",
         "sound": {
-          "title": "Muzik & Music Director",
+          "title": "Muzik & Mia",
           "text": "Cari, jadual dan segarkan bunyi tempat."
         },
         "screens": {
@@ -1195,7 +1195,7 @@
         "highlight": "tempat yang terasa menyatu.",
         "sound": {
           "title": "Bentuk identiti bunyi",
-          "text": "Cari muzik sendiri atau biarkan Music Director menterjemah konsep kepada arah yang boleh dijelaskan."
+          "text": "Cari muzik sendiri atau biarkan Mia menterjemah konsep kepada arah yang boleh dijelaskan."
         },
         "screens": {
           "title": "Bawa ke skrin",
@@ -1224,7 +1224,7 @@
         "title": "Pilih dunia muzik",
         "highlight": "yang sesuai dengan perniagaan anda.",
         "description": "Beat Breeze memberi operator platform layan diri pintar. Soundtrack menawarkan repertoir komersial yang dikenali dengan bimbingan BMAsia.",
-        "bbCore": "Zon · jadual · Music Director",
+        "bbCore": "Zon · jadual · Mia",
         "tryBeatBreeze": "Cuba Beat Breeze percuma",
         "sybDiscLabel": "Dibantu BMAsia",
         "sybDiscText": "Muzik yang dikenali untuk perniagaan",
@@ -1267,14 +1267,14 @@
         "playlist": "Deep House · bermula 19:00",
         "status": "Sedia"
       },
-      "musicDirectorLabel": "Cadangan Music Director",
+      "musicDirectorLabel": "Cadangan Mia",
       "musicDirectorText": "Naikkan tenaga di bumbung secara perlahan sebelum tetamu tiba. Kekalkan lobi tenang ketika daftar masuk paling sibuk.",
       "reason": "Berdasarkan zon, masa, tenaga dan jadual hari ini"
     },
     "beatBreezeLead": {
       "label": "Beat Breeze oleh BMAsia",
       "title": "Satu platform venue. Setiap zon mengalir.",
-      "description": "Pilih muzik sendiri atau biarkan Music Director membentuk hari anda. Jadualkan dan kawal setiap pemain dari satu tempat.",
+      "description": "Pilih muzik sendiri atau biarkan Mia membentuk hari anda. Jadualkan dan kawal setiap pemain dari satu tempat.",
       "cta": "Terokai platform",
       "proof1": "Percuma 14 hari",
       "proof2": "Tanpa kad jika BMAsia sediakan",
@@ -1287,7 +1287,7 @@
       "step2Title": "Sambungkan pemain",
       "step2Text": "Gunakan pelayar atau pasang aplikasi pada peranti sedia ada.",
       "step3Title": "Gerakkan setiap zon",
-      "step3Text": "Pilih muzik sendiri atau biarkan Music Director membina pelan awal.",
+      "step3Text": "Pilih muzik sendiri atau biarkan Mia membina pelan awal.",
       "finalDescription": "Cuba pengalaman muzik penuh selama 14 hari, tanpa kotak khas dan tanpa persediaan yang panjang. Minta BMAsia aturkan percubaan dan tiada kad diperlukan. Percubaan layan diri di beatbreeze.io memerlukan kad, tanpa caj semasa ia bermula."
     },
     "alternative": {
@@ -1323,7 +1323,7 @@
         "tagline": "Muzik latar berlesen sepenuhnya — tanpa sebarang kerumitan.",
         "feature1": "Katalog bebas royalti yang sentiasa berkembang — berlesen untuk perniagaan",
         "feature2": "Skop pelesenan disahkan untuk pelan dan wilayah anda",
-        "feature3": "Cadangan Music Director dengan alasan yang jelas",
+        "feature3": "Cadangan Mia, ejen muzik anda, dengan alasan yang jelas",
         "feature4": "Mampu dimainkan luar talian, penjadualan berbilang zon",
         "cta": "Terokai Beat Breeze"
       },
@@ -1604,7 +1604,7 @@
     "ourSolutions": {
       "sectionTitle": "Penyelesaian Kami",
       "sybTagline": "Repertoir komersial yang dikenali — artis biasa didengar, import Spotify dan persediaan dibantu BMAsia",
-      "bbTagline": "Operasi muzik pintar — katalog terpilih yang berkembang, Music Director, jadual dan kawalan zon langsung",
+      "bbTagline": "Operasi muzik pintar — katalog terpilih yang berkembang, Mia (ejen muzik anda), jadual dan kawalan zon langsung",
       "learnMore": "Lihat cara proses BMAsia berfungsi →"
     },
     "questions": {

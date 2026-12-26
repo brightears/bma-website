@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
-import { ArrowRight, Check, Compass, Sparkles } from 'lucide-react';
+import { ArrowRight, Check, Compass } from 'lucide-react';
 import { ImmersiveBeatBreeze } from '@/components/home/ImmersiveBeatBreeze';
 import { ClientLogos } from '@/components/sections';
 import { EXTERNAL_LINKS, withAttribution } from '@/lib/external-links';
@@ -105,32 +105,37 @@ export default function Home() {
           </motion.div>
 
           <div className="mt-16 grid items-stretch gap-5 xl:grid-cols-2">
-            <motion.article {...reveal} className="relative flex h-full min-w-0 flex-col overflow-hidden rounded-[2rem] border border-[#e8850c]/25 bg-[#0b1423] shadow-[0_30px_90px_rgba(0,212,200,0.06)] before:absolute before:inset-x-0 before:top-0 before:z-20 before:h-0.5 before:bg-[linear-gradient(90deg,#e8850c,#e7b94e,#73cf98,#00d4c8)]">
-              <div className="relative grid min-h-[330px] place-items-center overflow-hidden bg-[radial-gradient(circle_at_center,rgba(0,212,200,0.18),transparent_33%),radial-gradient(circle_at_15%_75%,rgba(232,133,12,0.24),transparent_30%),radial-gradient(circle_at_85%_20%,rgba(115,207,152,0.11),transparent_26%),#09121f] sm:min-h-[380px]">
-                <div className="absolute aspect-square w-[560px] rounded-full border border-cyan-300/15 shadow-[0_0_0_76px_rgba(0,212,200,0.025),0_0_0_150px_rgba(232,133,12,0.025)] motion-safe:animate-pulse-slow" />
-                <div className="relative z-10 flex h-48 w-48 flex-col items-center justify-center rounded-full border border-white/15 bg-[#0b1321]/80 text-center shadow-[0_0_90px_rgba(232,133,12,0.18)] backdrop-blur-xl">
-                  <Sparkles className="h-6 w-6 text-brand-orange" aria-hidden="true" />
-                  <strong className="mt-4 bg-gradient-to-r from-[#e8850c] via-[#e7b94e] to-[#00d4c8] bg-clip-text font-label text-xl font-medium text-transparent">Beat Breeze</strong>
-                  <span className="mt-1 text-xs text-white/40">{h('immersive.worlds.bbCore')}</span>
+            <motion.article {...reveal} className="relative flex h-full min-w-0 flex-col overflow-hidden rounded-[2rem] border border-[#6fe9dc]/30 bg-[#0b1423]">
+              <div className="relative grid min-h-[330px] place-items-center overflow-hidden bg-[#064a50] sm:min-h-[380px]">
+                <div className="relative z-10 flex flex-col items-center text-center">
+                  <Image
+                    src="/images/brand/beat-breeze/beat-breeze-logo-aqua-on-dark.png"
+                    alt="Beat Breeze by BMAsia Music"
+                    width={2218}
+                    height={467}
+                    sizes="272px"
+                    className="h-auto w-[13rem] sm:w-[17rem]"
+                  />
+                  <span className="mt-4 text-xs text-white/70">{h('immersive.worlds.bbCore')}</span>
                 </div>
                 {[
-                  { src: '/images/covers/bossa-nova-lounge.jpg', className: 'left-[8%] top-[16%] -rotate-6' },
-                  { src: '/images/covers/deep-house.jpg', className: 'right-[8%] top-[22%] rotate-6 [animation-delay:-1.6s]' },
-                  { src: '/images/covers/jazz-piano.jpg', className: 'bottom-[8%] right-[23%] -rotate-3 [animation-delay:-3s]' },
+                  { src: '/images/covers/bossa-nova-lounge.jpg', className: 'left-[8%] top-[7%] -rotate-6 sm:top-[12%]' },
+                  { src: '/images/covers/deep-house.jpg', className: 'right-[8%] top-[9%] rotate-6 [animation-delay:-1.6s] sm:top-[16%]' },
+                  { src: '/images/covers/jazz-piano.jpg', className: 'bottom-[5%] right-[23%] -rotate-3 [animation-delay:-3s] sm:bottom-[8%]' },
                 ].map((cover) => (
-                  <div key={cover.src} className={`absolute h-24 w-24 overflow-hidden rounded-2xl border border-white/15 shadow-2xl motion-safe:animate-float ${cover.className}`}>
+                  <div key={cover.src} className={`absolute h-20 w-20 overflow-hidden sm:h-24 sm:w-24 rounded-2xl border border-white/15 shadow-2xl motion-safe:animate-float ${cover.className}`}>
                     <Image src={cover.src} alt="" fill sizes="96px" className="object-cover" />
                   </div>
                 ))}
               </div>
               <div className="flex flex-1 flex-col p-7 sm:p-10">
-                <p className="font-label text-[10px] uppercase tracking-[0.2em] text-brand-orange">{h('twoSolutions.bb.badge')}</p>
-                <h3 className="bma-subsection-title mt-3 bg-gradient-to-r from-[#e8850c] via-[#e7b94e] via-[55%] to-[#00d4c8] bg-clip-text text-transparent xl:min-h-[58px]">Beat Breeze</h3>
+                <p className="font-label text-[10px] uppercase tracking-[0.2em] text-[#6fe9dc]">{h('twoSolutions.bb.badge')}</p>
+                <h3 className="bma-subsection-title mt-3 text-white xl:min-h-[58px]">Beat Breeze</h3>
                 <p className="mt-4 max-w-2xl text-pretty text-lg leading-8 text-white/52 xl:min-h-[64px]">{h('twoSolutions.bb.tagline')}</p>
                 <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                   {beatBreezeBenefits.map((benefit) => (
                     <li key={benefit.title} className="flex min-h-[132px] gap-3 rounded-[1.15rem] border border-white/[0.09] bg-white/[0.025] p-4">
-                      <span className="mt-0.5 grid h-6 w-6 flex-none place-items-center rounded-full bg-brand-orange/15 text-brand-orange">
+                      <span className="mt-0.5 grid h-6 w-6 flex-none place-items-center rounded-full bg-[#6fe9dc]/15 text-[#6fe9dc]">
                         <Check className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
                       </span>
                       <span>
