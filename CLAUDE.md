@@ -199,8 +199,8 @@ Applied to mobile nav menu in `components/layout/Header.tsx` (commit c903037, 11
 ## How a change goes live
 
 1. Work on a branch in its own worktree and open a pull request against `main`.
-2. This repository has no automatic checks yet. Before asking for a merge, run `npm run lint` and
-   `NODE_ENV=production npm run build` once, so a broken build shows before the merge.
+2. This repository has no automatic checks yet. Before asking for a merge, follow the `verify` skill
+   (`.claude/skills/verify/SKILL.md`): checks, build, and a look at the page.
 3. Norbert approves each merge. **Merging to `main` puts the site live**, so never push to `main`.
 4. After the deploy, check the page on https://bmasiamusic.com, on a phone size too.
 
