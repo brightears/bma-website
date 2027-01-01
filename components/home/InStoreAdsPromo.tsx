@@ -88,7 +88,7 @@ function Song({ title, text }: { title: string; text: string }) {
   return (
     <li className="grid grid-cols-[5.5rem_1fr] items-center bg-white/[0.07] sm:grid-cols-[8rem_1fr]">
       <span className="relative block aspect-square">
-        <Image src="/images/covers/cafe-jazz-singers.webp" alt="" fill sizes="128px" className="object-cover" />
+        <Image src="/images/covers/j-pop-in-colour.webp" alt="" fill sizes="128px" className="object-cover" />
       </span>
       <div className="px-5 py-3 sm:px-8">
         <p className="text-xl font-semibold text-white">{title}</p>
