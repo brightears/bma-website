@@ -93,9 +93,9 @@ export function Footer() {
 
 function ProductRoute({ href, title, description, palette }: { href: string; title: string; description: string; palette: 'beat' | 'soundtrack' }) {
   const tone = palette === 'beat'
-    ? 'border-brand-orange/22 bg-[linear-gradient(135deg,rgba(239,166,52,.1),rgba(56,211,199,.045))] hover:border-brand-orange/45'
+    ? 'border-[#6fe9dc]/[0.22] bg-[#6fe9dc]/[0.05] hover:border-[#6fe9dc]/45'
     : 'border-[#d6c2ff]/20 bg-[linear-gradient(135deg,rgba(214,194,255,.1),rgba(61,29,75,.18))] hover:border-[#d6c2ff]/42';
-  const accent = palette === 'beat' ? 'text-brand-orange' : 'text-[#d6c2ff]';
+  const accent = palette === 'beat' ? 'text-[#6fe9dc]' : 'text-[#d6c2ff]';
   return (
     <Link href={href} className={`group rounded-2xl border p-5 transition duration-200 hover:-translate-y-0.5 ${tone}`}>
       <span className="flex items-center justify-between gap-4">

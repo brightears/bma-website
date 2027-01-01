@@ -26,7 +26,7 @@ export function VolumeControllerShowcase({
   const locale = useLocale();
   const t = useTranslations('volumeController');
   const reduceMotion = useReducedMotion();
-  const accent = theme === 'soundtrack' ? '#d6c2ff' : theme === 'beat' ? '#49d5c5' : '#efa634';
+  const accent = theme === 'soundtrack' ? '#d6c2ff' : theme === 'beat' ? '#6fe9dc' : '#efa634';
   const href = `/${locale}/quotation?solution=${product}&source=volume-controller`;
 
   if (compact) {
@@ -37,7 +37,7 @@ export function VolumeControllerShowcase({
         viewport={{ once: true, margin: '-60px' }}
         className="relative mt-8 overflow-hidden border border-white/[0.09] bg-[#07131d]/88 p-5 shadow-[0_24px_60px_rgba(0,0,0,.28)] sm:p-6"
       >
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-brand-orange via-[#e6cf74] to-[#49d5c5]" />
+        <div className="absolute inset-x-0 top-0 h-px" style={{ background: accent }} />
         <div className="grid gap-5 sm:grid-cols-[8rem_1fr] sm:items-center">
           <div className="relative aspect-[3/2] overflow-hidden bg-white">
             <Image src="/images/bmasia-volume-controller.webp" alt={t('imageAlt')} fill sizes="160px" className="object-cover" />

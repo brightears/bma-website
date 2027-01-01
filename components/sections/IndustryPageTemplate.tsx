@@ -267,8 +267,8 @@ function EvidenceSection({ evidence }: { evidence: EvidenceKey }) {
 }
 
 function ProductFit({ href, palette, label, eyebrow, text, cta }: { href: string; palette: 'beat' | 'soundtrack'; label: string; eyebrow: string; text: string; cta: string }) {
-  const tone = palette === 'beat' ? 'border-brand-orange/22 bg-[linear-gradient(135deg,rgba(239,166,52,.1),rgba(73,213,197,.04))]' : 'border-[#d6c2ff]/20 bg-[linear-gradient(135deg,rgba(214,194,255,.09),rgba(61,29,75,.15))]';
-  const accent = palette === 'beat' ? 'text-brand-orange' : 'text-[#d6c2ff]';
+  const tone = palette === 'beat' ? 'border-[#6fe9dc]/[0.22] bg-[#6fe9dc]/[0.05]' : 'border-[#d6c2ff]/20 bg-[linear-gradient(135deg,rgba(214,194,255,.09),rgba(61,29,75,.15))]';
+  const accent = palette === 'beat' ? 'text-[#6fe9dc]' : 'text-[#d6c2ff]';
   return <Link href={href} className={`group rounded-[1.6rem] border p-7 transition hover:-translate-y-1 sm:p-9 ${tone}`}><p className={`font-label text-[10px] uppercase tracking-[.2em] ${accent}`}>{eyebrow}</p><h3 className="mt-5 font-headline text-3xl font-medium tracking-[-.035em]">{label}</h3><p className="mt-4 max-w-xl text-sm leading-6 text-white/48">{text}</p><span className={`mt-8 inline-flex items-center gap-2 font-label text-sm font-semibold ${accent}`}>{cta}<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span></Link>;
 }
 

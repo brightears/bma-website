@@ -309,9 +309,9 @@ function CopyrightHalf({ icon: Icon, eyebrow, title, description, accent, border
 }
 
 function ProductScope({ name, palette, badge, headline, note, labels, href, cta, conditionalLast = false }: { name: string; palette: 'beat' | 'soundtrack'; badge: string; headline: string; note: string; labels: string[]; href: string; cta: string; conditionalLast?: boolean }) {
-  const accent = palette === 'beat' ? '#f0a539' : '#d6c2ff';
+  const accent = palette === 'beat' ? '#6fe9dc' : '#d6c2ff';
   const surface = palette === 'beat'
-    ? 'bg-[radial-gradient(circle_at_85%_10%,rgba(56,211,199,.12),transparent_31%),linear-gradient(145deg,rgba(240,165,57,.09),rgba(8,23,34,.94))]'
+    ? 'bg-[#0b2430]'
     : 'bg-[radial-gradient(circle_at_85%_10%,rgba(214,194,255,.14),transparent_32%),linear-gradient(145deg,rgba(61,29,75,.23),rgba(8,23,34,.94))]';
 
   return (
@@ -397,10 +397,10 @@ function MarketGuide({ market, countryName, marketReady }: { market: LicensingMa
 }
 
 function MarketStatus({ title, status, description, tone }: { title: string; status: string; description: string; tone: 'beat' | 'soundtrack' }) {
-  const color = tone === 'beat' ? '#f0a539' : '#d6c2ff';
+  const color = tone === 'beat' ? '#6fe9dc' : '#d6c2ff';
   return (
     <div className="rounded-[1.25rem] border border-white/[0.08] bg-white/[0.02] p-5">
-      <div className="flex items-center justify-between gap-3"><strong className="text-base text-white">{title}</strong><span className="h-2 w-2 rounded-full" style={{ backgroundColor: color, boxShadow: `0 0 16px ${color}` }} /></div>
+      <div className="flex items-center justify-between gap-3"><strong className="text-base text-white">{title}</strong><span className="h-2 w-2 rounded-full" style={{ backgroundColor: color, boxShadow: tone === 'beat' ? undefined : `0 0 16px ${color}` }} /></div>
       <p className="mt-4 font-label text-[0.65rem] uppercase tracking-[0.16em]" style={{ color }}>{status}</p>
       <p className="mt-3 text-sm leading-6 text-white/42">{description}</p>
     </div>

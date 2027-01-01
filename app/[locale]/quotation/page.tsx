@@ -124,8 +124,8 @@ export default function QuotationPage() {
               Icon={Music2}
               title={t('interface.beatBreeze')}
               description={t('ourSolutions.bbTagline')}
-              className="border-[#49d5c5]/18 bg-[linear-gradient(145deg,rgba(239,166,52,.075),rgba(73,213,197,.035))]"
-              iconClassName="text-[#49d5c5]"
+              className="border-[#6fe9dc]/[0.18] bg-[#6fe9dc]/[0.045]"
+              iconClassName="text-[#6fe9dc]"
             />
             <ProductRoute
               href={`/${locale}/soundtrack-your-brand`}

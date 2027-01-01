@@ -38,7 +38,7 @@ const COUNTRY_CODES = [
 ] as const;
 
 const SOLUTION_KEYS = [
-  { value: 'beat-breeze', key: 'beatBreeze', accent: '#49d5c5' },
+  { value: 'beat-breeze', key: 'beatBreeze', accent: '#6fe9dc' },
   { value: 'soundtrack-your-brand', key: 'soundtrackYourBrand', accent: '#d6c2ff' },
   { value: 'not-sure', key: 'notSure', accent: '#efa634' },
 ] as const;

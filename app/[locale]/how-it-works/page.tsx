@@ -227,7 +227,7 @@ export default function HowItWorksPage() {
                 whileHover={reduceMotion ? undefined : { y: -5 }}
                 className={`${styles.routeCard} ${styles.beatRoute}`}
               >
-                <Image src="/images/product-bb-hero.webp" alt="" fill className={styles.routeImage} sizes="(min-width: 768px) 50vw, 100vw" aria-hidden="true" />
+                <Image src="/images/beat-breeze/playlist-cover-lit-window.webp" alt="" fill className={styles.routeImage} sizes="(min-width: 768px) 50vw, 100vw" aria-hidden="true" />
                 <div className={styles.routeOverlay} aria-hidden="true" />
                 <div className={styles.routeContent}>
                   <span>{immersive('paths.beatLabel')}</span>

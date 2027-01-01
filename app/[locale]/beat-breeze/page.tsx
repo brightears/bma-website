@@ -68,7 +68,7 @@ const includedVisualLoops = [
     poster: '/media/beat-breeze/waterfall-steps-back.jpg',
     duration: '0:19',
     hasAudio: true,
-    accent: '#49d5c5',
+    accent: '#6fe9dc',
   },
   {
     key: 'snow',
@@ -227,18 +227,16 @@ export default function BeatBreezePage() {
   return (
     <div className="overflow-hidden bg-[#06111a] text-white">
       <section className="bma-grain relative isolate min-h-[100dvh] overflow-hidden px-5 pb-20 pt-28 sm:px-8 sm:pt-32 lg:flex lg:items-center lg:px-16">
-        <Image src="/images/product-bb-hero.webp" alt="" fill priority className="-z-30 object-cover opacity-[0.11]" sizes="100vw" aria-hidden="true" />
+        <Image src="/images/beat-breeze/playlist-cover-lit-window.webp" alt="" fill priority className="-z-30 object-cover opacity-[0.11]" sizes="100vw" aria-hidden="true" />
         <div className="absolute inset-0 -z-20 bg-[linear-gradient(105deg,#06111a_0%,rgba(6,17,26,.96)_47%,rgba(6,17,26,.72)_100%)]" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_78%_30%,rgba(52,211,199,.14),transparent_27%),radial-gradient(circle_at_16%_28%,rgba(239,166,52,.18),transparent_28%)]" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_16%_28%,rgba(239,166,52,.18),transparent_28%)]" />
 
         <div className="bma-container grid gap-14 lg:grid-cols-[0.86fr_1.14fr] lg:items-center lg:gap-16">
           <motion.div initial={false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.72 }}>
-            <div className="inline-flex items-center gap-2 rounded-full border border-brand-orange/20 bg-brand-orange/[0.07] px-3 py-1.5 font-label text-[10px] uppercase tracking-[0.2em] text-brand-orange">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#49d5c5] shadow-[0_0_12px_#49d5c5]" /> Beat Breeze
-            </div>
+            <Image src="/images/brand/beat-breeze/beat-breeze-logo-aqua-on-dark.png" alt="Beat Breeze by BMAsia Music" width={2218} height={467} priority className="mb-9 h-auto w-52 sm:w-60" sizes="240px" />
             <p className="bma-kicker mt-7">{t('redesign.hero.eyebrow')}</p>
             <h1 className="bma-display bma-page-title mt-5 max-w-3xl">
-              {t('redesign.hero.title')} <span className="bg-gradient-to-r from-brand-orange via-[#e4ca68] to-[#49d5c5] bg-clip-text text-transparent">{t('redesign.hero.highlight')}</span>
+              {t('redesign.hero.title')} <span className="text-[#6fe9dc]">{t('redesign.hero.highlight')}</span>
             </h1>
             <p className="bma-lede mt-7 max-w-2xl">{t('redesign.hero.description')}</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -251,7 +249,6 @@ export default function BeatBreezePage() {
           </motion.div>
 
           <motion.div initial={false} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .75, delay: .14 }} className="relative">
-            <div className="absolute -inset-12 rounded-full bg-[#49d5c5]/[0.06] blur-3xl" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#081622]/90 shadow-[0_42px_120px_rgba(0,0,0,.48)] backdrop-blur-xl">
               <div className="flex items-center justify-between border-b border-white/[0.08] px-5 py-4 sm:px-7 sm:py-5">
                 <div><p className="font-label text-[10px] uppercase tracking-[.2em] text-white/36">{t('redesign.controlRoom.label')}</p><p className="mt-1 text-sm font-semibold">{t('redesign.controlRoom.venue')}</p></div>
@@ -274,7 +271,7 @@ export default function BeatBreezePage() {
                     <div key={key} className="relative grid grid-cols-[2.9rem_1fr_auto] items-center gap-3 rounded-2xl border border-white/[0.075] bg-white/[0.03] p-3.5 sm:grid-cols-[3.5rem_1fr_auto] sm:p-4">
                       <span className="relative z-10 grid h-9 w-9 place-items-center rounded-full border border-white/12 bg-[#081622] font-mono text-[9px] text-brand-orange">{time}</span>
                       <div><p className="text-sm font-medium">{t(`redesign.controlRoom.${key}`)}</p><p className="mt-1 text-xs text-white/40">{playlist}</p></div>
-                      <div className="hidden text-right sm:block"><p className="font-mono text-xs text-[#49d5c5]">{energy}</p><p className="mt-1 text-[9px] uppercase tracking-[.16em] text-white/25">{t('redesign.controlRoom.energy')}</p></div>
+                      <div className="hidden text-right sm:block"><p className="font-mono text-xs text-[#6fe9dc]">{energy}</p><p className="mt-1 text-[9px] uppercase tracking-[.16em] text-white/25">{t('redesign.controlRoom.energy')}</p></div>
                       {index === 1 && <span className="absolute -right-1 -top-2 rounded-md bg-brand-orange px-2 py-1 font-label text-[8px] uppercase tracking-[.12em] text-[#101417]">{t('redesign.controlRoom.updated')}</span>}
                     </div>
                   ))}
@@ -297,7 +294,7 @@ export default function BeatBreezePage() {
           </motion.div>
 
           <div className="relative mt-16">
-            <div className="absolute left-5 top-0 h-full w-px bg-[linear-gradient(#efa634,#49d5c5,rgba(73,213,197,.08))] sm:left-20 lg:left-1/2" aria-hidden="true" />
+            <div className="absolute left-5 top-0 h-full w-px bg-[#6fe9dc]/25 sm:left-20 lg:left-1/2" aria-hidden="true" />
             {dayMoments.map((moment, index) => (
               <motion.article key={moment.key} {...reveal} className={`relative grid min-h-[15rem] grid-cols-[3rem_1fr] gap-5 pb-10 sm:grid-cols-[8rem_1fr] lg:grid-cols-2 lg:gap-16 ${index % 2 ? '' : 'lg:text-right'}`}>
                 <div className={`hidden lg:block ${index % 2 ? 'lg:order-2' : ''}`}>
@@ -324,7 +321,7 @@ export default function BeatBreezePage() {
         <div className="bma-container grid gap-12 lg:grid-cols-[0.74fr_1.26fr] lg:items-start">
           <motion.div {...reveal} className="lg:sticky lg:top-32">
             <p className="bma-kicker">{t('redesign.musicDirector.eyebrow')}</p>
-            <h2 className="bma-section-title mt-5 bg-[linear-gradient(100deg,#ffffff_8%,#ffffff_36%,#e7c55f_68%,#49d5c5_100%)] bg-clip-text text-transparent">{t('redesign.musicDirector.title')}</h2>
+            <h2 className="bma-section-title mt-5 text-white">{t('redesign.musicDirector.title')}</h2>
             <p className="bma-lede mt-6">{t('redesign.musicDirector.description')}</p>
             <div className="mt-8 space-y-2">
               {musicDirectorScenarios.map((key) => (
@@ -337,7 +334,7 @@ export default function BeatBreezePage() {
           </motion.div>
 
           <motion.div {...reveal} className="overflow-hidden rounded-[2rem] border border-white/10 bg-[#091722] shadow-[0_34px_100px_rgba(0,0,0,.3)]">
-            <div className="flex items-center justify-between border-b border-white/[0.08] px-5 py-4 sm:px-7"><p className="font-label text-[10px] uppercase tracking-[.2em] text-white/32">Music Director</p><span className="inline-flex items-center gap-2 text-xs text-emerald-200"><i className="h-1.5 w-1.5 rounded-full bg-emerald-300" />{t('redesign.musicDirector.ready')}</span></div>
+            <div className="flex items-center justify-between border-b border-white/[0.08] px-5 py-4 sm:px-7"><p className="font-label text-[10px] uppercase tracking-[.2em] text-white/32">Mia</p><span className="inline-flex items-center gap-2 text-xs text-emerald-200"><i className="h-1.5 w-1.5 rounded-full bg-emerald-300" />{t('redesign.musicDirector.ready')}</span></div>
             <div className="p-5 sm:p-8">
               <div className="ml-auto max-w-[85%] rounded-[1.4rem_1.4rem_.35rem_1.4rem] bg-brand-orange px-5 py-4 text-sm leading-6 text-[#111820] shadow-[0_18px_50px_rgba(239,166,52,.12)]">
                 {t(`redesign.musicDirector.${scenario}.request`)}
@@ -352,7 +349,7 @@ export default function BeatBreezePage() {
                   </span>
                 </div>
                 <div>
-                  <p className="font-label text-[10px] uppercase tracking-[.18em] text-[#49d5c5]">{t('redesign.musicDirector.recommendation')}</p>
+                  <p className="font-label text-[10px] uppercase tracking-[.18em] text-[#6fe9dc]">{t('redesign.musicDirector.recommendation')}</p>
                   <h3 className="mt-2 text-xl font-medium">{t(`redesign.musicDirector.${scenario}.result`)}</h3>
                   <p className="mt-3 text-sm leading-6 text-white/48">{t(`redesign.musicDirector.${scenario}.reason`)}</p>
                   <div className="mt-5 flex flex-wrap gap-2">
@@ -378,7 +375,7 @@ export default function BeatBreezePage() {
                     </button>
                     <a
                       href={catalogue}
-                      className="inline-flex items-center gap-2 rounded-full border border-white/12 px-4 py-2 text-xs font-semibold text-white/72 transition hover:border-[#49d5c5]/35 hover:bg-[#49d5c5]/[0.06]"
+                      className="inline-flex items-center gap-2 rounded-full border border-white/12 px-4 py-2 text-xs font-semibold text-white/72 transition hover:border-[#6fe9dc]/35 hover:bg-[#6fe9dc]/[0.06]"
                     >
                       {t('redesign.musicDirector.keepBrowsing')}
                       <ExternalLink className="h-3.5 w-3.5" />
@@ -396,12 +393,12 @@ export default function BeatBreezePage() {
                     transition={reduceMotion ? { duration: 0 } : undefined}
                     className="overflow-hidden"
                   >
-                    <div role="status" className="mt-4 grid gap-4 rounded-2xl border border-[#49d5c5]/20 bg-[#49d5c5]/[0.055] p-4 sm:grid-cols-[auto_1fr_auto] sm:items-center">
-                      <span className="grid h-10 w-10 place-items-center rounded-full border border-[#49d5c5]/25 bg-[#49d5c5]/[0.08] text-[#7ce8da]">
+                    <div role="status" className="mt-4 grid gap-4 rounded-2xl border border-[#6fe9dc]/20 bg-[#6fe9dc]/[0.055] p-4 sm:grid-cols-[auto_1fr_auto] sm:items-center">
+                      <span className="grid h-10 w-10 place-items-center rounded-full border border-[#6fe9dc]/25 bg-[#6fe9dc]/[0.08] text-[#6fe9dc]">
                         <CalendarClock className="h-4 w-4" />
                       </span>
                       <div>
-                        <p className="font-label text-[9px] uppercase tracking-[.18em] text-[#7ce8da]">{t('redesign.musicDirector.steps.review')}</p>
+                        <p className="font-label text-[9px] uppercase tracking-[.18em] text-[#6fe9dc]">{t('redesign.musicDirector.steps.review')}</p>
                         <strong className="mt-1 block text-sm font-medium text-white/82">{t(`redesign.musicDirector.${scenario}.prompt`)}</strong>
                       </div>
                       <span className="font-mono text-[10px] text-white/38">{t('redesign.musicDirector.steps.play')}</span>
@@ -433,7 +430,7 @@ export default function BeatBreezePage() {
         <div className="bma-container">
           <motion.div {...reveal} className="max-w-4xl">
             <p className="bma-kicker">{t('redesign.media.eyebrow')}</p>
-            <h2 className="bma-section-title mt-5 bg-[linear-gradient(100deg,#ffffff_8%,#ffffff_36%,#e7c55f_68%,#49d5c5_100%)] bg-clip-text text-transparent">{t('redesign.media.title')}</h2>
+            <h2 className="bma-section-title mt-5 text-white">{t('redesign.media.title')}</h2>
             <p className="bma-lede mt-6">{t('redesign.media.description')}</p>
           </motion.div>
 
@@ -444,7 +441,7 @@ export default function BeatBreezePage() {
                 href={`#beat-breeze-${key}`}
                 className={`group flex min-h-20 items-center gap-4 border-white/[0.08] px-4 text-left text-white/52 transition duration-300 hover:bg-white/[0.035] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand-orange sm:px-5 ${index < 2 ? 'border-b sm:border-b-0' : ''} ${index % 2 === 0 ? 'border-r' : ''} ${index < capabilityKeys.length - 1 ? 'sm:border-r' : 'sm:border-r-0'}`}
               >
-                <span className="font-mono text-[10px] text-brand-orange transition group-hover:text-[#71e2d4]">0{index + 1}</span>
+                <span className="font-mono text-[10px] text-brand-orange transition group-hover:text-[#6fe9dc]">0{index + 1}</span>
                 <span className="font-label text-[10px] font-semibold uppercase tracking-[.16em]">{t(`redesign.capabilities.${key}`)}</span>
               </a>
             ))}
@@ -479,7 +476,7 @@ export default function BeatBreezePage() {
         <div className="bma-container grid gap-12 lg:grid-cols-[0.78fr_1.22fr]">
           <motion.div {...reveal}>
             <p className="bma-kicker">{t('redesign.connections.eyebrow')}</p>
-            <h2 className="bma-section-title mt-5 bg-[linear-gradient(100deg,#ffffff_8%,#ffffff_38%,#e7c55f_70%,#49d5c5_100%)] bg-clip-text text-transparent">{t('redesign.connections.title')}</h2>
+            <h2 className="bma-section-title mt-5 text-white">{t('redesign.connections.title')}</h2>
             <p className="bma-lede mt-6">{t('redesign.connections.description')}</p>
           </motion.div>
           <div className="relative">
@@ -506,9 +503,9 @@ export default function BeatBreezePage() {
       <FaqSection namespace="beatBreezePage.redesign.faq" accent="#EFA634" className="bg-[#06111a]" />
 
       <section className="bma-grain relative overflow-hidden px-5 py-24 text-center sm:px-8 md:py-36 lg:px-16">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_100%,rgba(239,166,52,.19),transparent_46%),radial-gradient(circle_at_75%_0,rgba(73,213,197,.08),transparent_32%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_100%,rgba(239,166,52,.19),transparent_46%)]" />
         <motion.div {...reveal} className="relative mx-auto max-w-4xl">
-          <h2 className="bma-section-title bg-gradient-to-r from-brand-orange via-[#e6cf74] to-[#49d5c5] bg-clip-text text-transparent">{t('redesign.final.title')}</h2>
+          <h2 className="bma-section-title text-[#6fe9dc]">{t('redesign.final.title')}</h2>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-white/52">{t('redesign.final.description')}</p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <a href={withAttribution(EXTERNAL_LINKS.beatBreezeSignup, 'beat_breeze_product', 'final_trial')} className="bma-button-primary min-h-14 px-8">{t('redesign.hero.trial')} <ArrowRight className="h-4 w-4" /></a>
@@ -537,14 +534,14 @@ function AiRadioSection({ locale }: { locale: string }) {
 
   return (
     <section id="ai-radio" className="bma-grain bma-section relative scroll-mt-20 overflow-hidden border-t border-white/[0.08] bg-[#050e16]">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_82%_24%,rgba(239,166,52,.13),transparent_30%),radial-gradient(circle_at_12%_88%,rgba(73,213,197,.09),transparent_32%)]" aria-hidden="true" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_82%_24%,rgba(239,166,52,.13),transparent_30%)]" aria-hidden="true" />
       <div className="bma-container relative">
         <div className="grid gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-16">
           <motion.div {...reveal}>
             <p className="inline-flex items-center gap-2 rounded-full border border-brand-orange/25 bg-brand-orange/[0.08] px-3 py-1.5 font-label text-[10px] uppercase tracking-[0.2em] text-brand-orange">
               <Radio className="h-3.5 w-3.5" /> {t('eyebrow')}
             </p>
-            <h2 className="bma-section-title mt-6 bg-[linear-gradient(100deg,#ffffff_8%,#ffffff_40%,#e7c55f_72%,#49d5c5_100%)] bg-clip-text text-transparent">{t('title')}</h2>
+            <h2 className="bma-section-title mt-6 text-white">{t('title')}</h2>
             <p className="bma-lede mt-6">{t('description')}</p>
             <p className="mt-4 text-sm text-white/44">{t('audience')}</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -555,7 +552,7 @@ function AiRadioSection({ locale }: { locale: string }) {
             </div>
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-white/40">
               <span>{t('previewNote')}</span>
-              <a href={radioSite} className="inline-flex items-center gap-1.5 text-white/56 underline-offset-4 transition hover:text-[#7ce8da] hover:underline">{t('more')} <ExternalLink className="h-3.5 w-3.5" /></a>
+              <a href={radioSite} className="inline-flex items-center gap-1.5 text-white/56 underline-offset-4 transition hover:text-[#6fe9dc] hover:underline">{t('more')} <ExternalLink className="h-3.5 w-3.5" /></a>
             </div>
           </motion.div>
 
@@ -601,7 +598,7 @@ function AiRadioSection({ locale }: { locale: string }) {
                   <li key={key} className={`grid grid-cols-[3rem_1fr] gap-3 rounded-2xl border p-3.5 sm:grid-cols-[3.5rem_1fr_auto] sm:items-center sm:p-4 ${status === 'next' ? 'border-brand-orange/30 bg-brand-orange/[0.07]' : 'border-white/[0.075] bg-white/[0.03]'}`}>
                     <span className="font-mono text-xs text-brand-orange sm:text-[11px]">{time}</span>
                     <div className="min-w-0">
-                      <p className="font-label text-[9px] uppercase tracking-[.16em] text-[#49d5c5]">{t(`station.breaks.${key}.type`)}</p>
+                      <p className="font-label text-[9px] uppercase tracking-[.16em] text-[#6fe9dc]">{t(`station.breaks.${key}.type`)}</p>
                       <p className="mt-1 text-sm leading-6 text-white/78">{t(`station.breaks.${key}.line`)}</p>
                     </div>
                     <span className={`col-start-2 text-[10px] uppercase tracking-[.14em] sm:col-start-auto sm:text-right ${status === 'aired' ? 'text-emerald-200/80' : status === 'next' ? 'text-brand-orange' : 'text-white/30'}`}>
@@ -650,7 +647,7 @@ function DaySignalScene({ variant }: { variant: number }) {
   const reduceMotion = useReducedMotion();
 
   return (
-    <div className="ml-auto max-w-md overflow-hidden rounded-2xl border border-white/[0.08] bg-[linear-gradient(145deg,rgba(255,255,255,.035),rgba(73,213,197,.025))] p-5 text-left shadow-[inset_0_1px_0_rgba(255,255,255,.035)]">
+    <div className="ml-auto max-w-md overflow-hidden rounded-2xl border border-white/[0.08] bg-white/[0.03] p-5 text-left shadow-[inset_0_1px_0_rgba(255,255,255,.035)]">
       <div className="flex items-center justify-between">
         <span className="font-mono text-[10px] text-white/30">{t('signal')} / 0{variant + 1}</span>
         <i className="h-1.5 w-1.5 rounded-full bg-emerald-300 shadow-[0_0_12px_rgba(110,231,183,.65)]" />
@@ -674,7 +671,7 @@ function DaySignalScene({ variant }: { variant: number }) {
                   whileInView={reduceMotion ? undefined : { scaleX: 1 }}
                   viewport={{ once: true }}
                   transition={reduceMotion ? undefined : { duration: .7, delay: index * .12 }}
-                  className="block h-full origin-left rounded-full bg-[linear-gradient(90deg,#efa634,#e7c55f,#49d5c5)]"
+                  className="block h-full origin-left rounded-full bg-[#6fe9dc]"
                   style={{ width: `${width}%` }}
                 />
               </div>
@@ -684,18 +681,18 @@ function DaySignalScene({ variant }: { variant: number }) {
       )}
 
       {variant === 1 && (
-        <div className="relative mt-5 grid h-24 grid-cols-[1fr_auto] items-center overflow-hidden rounded-xl border border-[#49d5c5]/10 bg-[#49d5c5]/[0.035] px-5">
+        <div className="relative mt-5 grid h-24 grid-cols-[1fr_auto] items-center overflow-hidden rounded-xl border border-[#6fe9dc]/10 bg-[#6fe9dc]/[0.035] px-5">
           <div>
-            <CloudRain className="h-6 w-6 text-[#74dfd2]" />
+            <CloudRain className="h-6 w-6 text-[#6fe9dc]" />
             <strong className="mt-2 block font-mono text-lg font-medium text-white/78">29°C</strong>
           </div>
           <div className="relative h-20 w-40">
             <motion.i
               animate={reduceMotion ? undefined : { x: [-8, 12, -8], y: [2, -5, 2] }}
               transition={reduceMotion ? undefined : { duration: 7, repeat: Infinity, ease: 'easeInOut' }}
-              className="absolute right-1 top-2 h-14 w-24 rounded-[55%_45%_60%_40%] bg-[radial-gradient(circle_at_35%_35%,rgba(73,213,197,.5),rgba(73,213,197,.04)_70%)] blur-sm"
+              className="absolute right-1 top-2 h-14 w-24 rounded-[55%_45%_60%_40%] bg-[#6fe9dc]/20"
             />
-            <i className="absolute bottom-3 left-0 h-px w-full bg-[linear-gradient(90deg,transparent,#49d5c5,#efa634,transparent)]" />
+            <i className="absolute bottom-3 left-0 h-px w-full bg-[#6fe9dc]/60" />
             <i className="absolute bottom-7 left-8 h-px w-24 rotate-[-8deg] bg-white/18" />
           </div>
         </div>
@@ -708,7 +705,7 @@ function DaySignalScene({ variant }: { variant: number }) {
             transition={reduceMotion ? undefined : { duration: 18, repeat: Infinity, ease: 'linear' }}
             className="absolute h-20 w-20 rounded-full border border-dashed border-brand-orange/25"
           />
-          <i className="absolute h-14 w-14 rounded-full border border-[#49d5c5]/18" />
+          <i className="absolute h-14 w-14 rounded-full border border-[#6fe9dc]/[0.18]" />
           <div className="relative text-center">
             <MoonStar className="mx-auto h-5 w-5 text-brand-orange" />
             <strong className="mt-1 block font-mono text-xs font-medium text-white/76">18:36</strong>
@@ -731,11 +728,11 @@ function DaySignalScene({ variant }: { variant: number }) {
                   <motion.i
                     animate={reduceMotion ? undefined : { opacity: [.45, 1, .45] }}
                     transition={reduceMotion ? undefined : { duration: 2.8, delay: index * .35, repeat: Infinity }}
-                    className="block h-full rounded-full bg-[linear-gradient(90deg,#efa634,#49d5c5)]"
+                    className="block h-full rounded-full bg-[#6fe9dc]"
                     style={{ width: `${width}%` }}
                   />
                 </span>
-                <span className="font-mono text-[9px] text-[#6fe0d2]">0{index + 1}</span>
+                <span className="font-mono text-[9px] text-[#6fe9dc]">0{index + 1}</span>
               </div>
             );
           })}
@@ -868,7 +865,7 @@ function VisualLoopTheater({
               aria-pressed={!isMuted}
               aria-label={isMuted ? t('loopSoundOn') : t('loopSoundOff')}
               title={isMuted ? t('loopSoundOn') : t('loopSoundOff')}
-              className="grid h-10 w-10 place-items-center rounded-full border border-white/14 bg-[#06111a]/70 text-white shadow-lg backdrop-blur transition hover:bg-[#06111a]/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49d5c5]"
+              className="grid h-10 w-10 place-items-center rounded-full border border-white/14 bg-[#06111a]/70 text-white shadow-lg backdrop-blur transition hover:bg-[#06111a]/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6fe9dc]"
             >
               {isMuted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
             </button>
@@ -960,7 +957,7 @@ function CreativeReviewPreview({ ariaLabel }: { ariaLabel: string }) {
           </motion.div>
         </AnimatePresence>
         <span className="absolute bottom-3 left-3 grid h-8 w-8 place-items-center rounded-full bg-brand-orange text-xs font-bold text-[#111820] shadow-[0_8px_24px_rgba(239,166,52,.24)]" aria-hidden="true">✓</span>
-        <span className="absolute inset-x-3 bottom-3 ml-11 h-px bg-[linear-gradient(90deg,#efa634,#e7c55f,#49d5c5,transparent)]" aria-hidden="true" />
+        <span className="absolute inset-x-3 bottom-3 ml-11 h-px bg-[#6fe9dc]/70" aria-hidden="true" />
       </div>
 
       <div className="mt-3 grid grid-cols-2 gap-2">
@@ -971,7 +968,7 @@ function CreativeReviewPreview({ ariaLabel }: { ariaLabel: string }) {
             onClick={() => setDraft(index)}
             aria-pressed={draft === index}
             aria-label={`${ariaLabel} 0${index + 1}`}
-            className={`group/draft relative aspect-video overflow-hidden rounded-xl border transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange ${draft === index ? 'border-[#49d5c5]/65 opacity-100' : 'border-white/10 opacity-52 hover:border-white/20 hover:opacity-100'}`}
+            className={`group/draft relative aspect-video overflow-hidden rounded-xl border transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange ${draft === index ? 'border-[#6fe9dc]/65 opacity-100' : 'border-white/10 opacity-52 hover:border-white/20 hover:opacity-100'}`}
           >
             <Image src={image} alt="" fill sizes="(min-width: 1024px) 15vw, 42vw" className="object-cover transition duration-500 group-hover/draft:scale-[1.025]" />
             <span className={`absolute inset-0 transition ${draft === index ? 'bg-transparent' : 'bg-[#06111a]/32'}`} aria-hidden="true" />
@@ -1006,10 +1003,9 @@ function MediaChapter({
   const reduceMotion = useReducedMotion();
 
   return (
-    <motion.article {...reveal} className={`group relative overflow-hidden rounded-[1.6rem] border border-white/[0.09] bg-[#0a1825] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,.025)] before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-[linear-gradient(90deg,transparent,#efa634,#e7c55f,#49d5c5,transparent)] before:opacity-55 sm:p-8 ${className}`}>
-      {visual === 'screens' && <div className="absolute inset-x-0 top-0 h-2/5 bg-[radial-gradient(circle_at_70%_10%,rgba(73,213,197,.16),transparent_38%)]" />}
+    <motion.article {...reveal} className={`group relative overflow-hidden rounded-[1.6rem] border border-white/[0.09] bg-[#0a1825] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,.025)] before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-[#6fe9dc] before:opacity-40 sm:p-8 ${className}`}>
       <div className="relative flex h-full flex-col">
-        <span className="grid h-11 w-11 place-items-center rounded-2xl border border-brand-orange/20 bg-brand-orange/[0.07] text-brand-orange transition duration-300 group-hover:-translate-y-0.5 group-hover:border-[#49d5c5]/25 group-hover:text-[#77e3d6]"><Icon className="h-5 w-5" /></span>
+        <span className="grid h-11 w-11 place-items-center rounded-2xl border border-brand-orange/20 bg-brand-orange/[0.07] text-brand-orange transition duration-300 group-hover:-translate-y-0.5 group-hover:border-[#6fe9dc]/25 group-hover:text-[#6fe9dc]"><Icon className="h-5 w-5" /></span>
         <p className="mt-8 font-label text-[10px] uppercase tracking-[.2em] text-brand-orange">{label}</p>
         <h3 className="mt-3 max-w-lg text-2xl font-medium sm:text-3xl">{title}</h3>
         <p className="mt-4 max-w-xl text-sm leading-6 text-white/46">{text}</p>
@@ -1048,9 +1044,9 @@ function CapabilityChapter({
   return (
     <motion.article id={id} {...reveal} className="scroll-mt-28">
       <header className="mb-7 flex items-center gap-4 sm:mb-9">
-        <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-full border font-mono text-[10px] ${accent ? 'border-[#49d5c5]/35 bg-[#49d5c5]/[0.07] text-[#74e4d7]' : 'border-brand-orange/28 bg-brand-orange/[0.055] text-brand-orange'}`}>{number}</span>
+        <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-full border font-mono text-[10px] ${accent ? 'border-[#6fe9dc]/35 bg-[#6fe9dc]/[0.07] text-[#6fe9dc]' : 'border-brand-orange/28 bg-brand-orange/[0.055] text-brand-orange'}`}>{number}</span>
         <h3 className="font-label text-xs font-semibold uppercase tracking-[.2em] text-white/74 sm:text-sm">{title}</h3>
-        <span className={`h-px flex-1 ${accent ? 'bg-[linear-gradient(90deg,rgba(73,213,197,.58),rgba(239,166,52,.2),transparent)]' : 'bg-[linear-gradient(90deg,rgba(239,166,52,.42),rgba(73,213,197,.22),transparent)]'}`} />
+        <span className={`h-px flex-1 ${accent ? 'bg-[#6fe9dc]/35' : 'bg-brand-orange/25'}`} />
       </header>
       <div className="grid gap-4 lg:grid-cols-12">{children}</div>
     </motion.article>
