@@ -961,6 +961,36 @@
     }
   },
   "homePage": {
+    "inStoreAds": {
+      "name": "Beat Breeze · Quảng cáo tại cửa hàng",
+      "title": "Bán thời lượng quảng cáo ngay tại cửa hàng của bạn",
+      "body": "Với Quảng cáo tại cửa hàng, nhà cung cấp đặt các quảng cáo âm thanh ngắn tại cửa hàng của bạn. Bạn duyệt từng quảng cáo và doanh thu là của bạn. Dành cho đơn vị bán lẻ có nhiều chi nhánh như siêu thị, cửa hàng tiện lợi và nhà thuốc.",
+      "points": {
+        "suppliers": {
+          "title": "Nhà cung cấp tự thực hiện",
+          "body": "Họ thêm quảng cáo hoặc tạo bằng AI, chọn cửa hàng và thời gian, rồi xem giá."
+        },
+        "approval": {
+          "title": "Không gì được phát khi bạn chưa duyệt",
+          "body": "Hãy nghe quảng cáo trước. Sau đó duyệt, yêu cầu chỉnh sửa hoặc từ chối."
+        },
+        "price": {
+          "title": "Bạn đặt giá",
+          "body": "Bạn xuất hóa đơn cho nhà cung cấp và giữ toàn bộ doanh thu. Mỗi lượt phát trọn vẹn đều được đếm, và Beat Breeze không thu phần nào."
+        }
+      },
+      "demo": "Yêu cầu demo",
+      "film": "Xem phim (40 giây, tiếng Anh)",
+      "presentation": "Xem bài giới thiệu (tiếng Anh)",
+      "queue": {
+        "music": "Nhạc của bạn",
+        "pauses": "Tạm dừng khi có quảng cáo",
+        "ad": "Thức uống yến mạch mới",
+        "adFrom": "Quảng cáo của nhà cung cấp",
+        "approved": "Bạn đã duyệt",
+        "continues": "Bài hát đó phát tiếp"
+      }
+    },
     "immersive": {
       "hero": {
         "eyebrow": "BMAsia · Âm nhạc, nội dung truyền thông và trải nghiệm không gian",

@@ -961,6 +961,36 @@
     }
   },
   "homePage": {
+    "inStoreAds": {
+      "name": "Beat Breeze · In-Store Ads",
+      "title": "Sell ad time in your own stores",
+      "body": "With In-Store Ads, your suppliers book short audio ads in your stores. You approve each one, and the income is yours. It’s made for shops with several branches, such as supermarkets, convenience stores and pharmacies.",
+      "points": {
+        "suppliers": {
+          "title": "Suppliers do the work",
+          "body": "They add their ad or make one with AI, pick the stores and times, and see the price."
+        },
+        "approval": {
+          "title": "Nothing plays without your yes",
+          "body": "Listen first. Then approve the ad, ask for a change or decline it."
+        },
+        "price": {
+          "title": "You set the price",
+          "body": "You invoice your suppliers and keep the income. Every finished play is counted, and Beat Breeze takes no share."
+        }
+      },
+      "demo": "Ask for a demo",
+      "film": "Watch the film (40 seconds)",
+      "presentation": "See the presentation",
+      "queue": {
+        "music": "Your music",
+        "pauses": "Pauses for the ad",
+        "ad": "New oat drink",
+        "adFrom": "Your supplier’s ad",
+        "approved": "Approved by you",
+        "continues": "The same song continues"
+      }
+    },
     "immersive": {
       "hero": {
         "eyebrow": "BMAsia · Music, media and venue experience",

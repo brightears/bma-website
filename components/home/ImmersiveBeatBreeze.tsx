@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { InStoreAdsPromo } from './InStoreAdsPromo';
 import { MusicLabPromo } from './MusicLabPromo';
 import { useLocale, useTranslations } from 'next-intl';
 import {
@@ -425,6 +426,8 @@ export function ImmersiveBeatBreeze() {
         </div>
         <a className={styles.scrollCue} href="#experience"><span>{t('hero.scroll')}</span><i /></a>
       </section>
+
+      <InStoreAdsPromo />
 
       <section className={styles.experience} id="experience">
         <div className={styles.sectionIntro}>
