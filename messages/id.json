@@ -961,6 +961,36 @@
     }
   },
   "homePage": {
+    "inStoreAds": {
+      "name": "Beat Breeze · Iklan di toko",
+      "title": "Jual waktu iklan di toko Anda sendiri",
+      "body": "Dengan Iklan di toko, pemasok memesan iklan audio singkat di toko Anda. Anda menyetujui setiap iklan, dan pendapatannya milik Anda. Dibuat untuk usaha dengan beberapa cabang, seperti supermarket, minimarket, dan apotek.",
+      "points": {
+        "suppliers": {
+          "title": "Pemasok yang mengerjakannya",
+          "body": "Mereka menambahkan iklan atau membuatnya dengan AI, memilih toko dan waktu, lalu melihat harganya."
+        },
+        "approval": {
+          "title": "Tidak ada yang diputar tanpa persetujuan Anda",
+          "body": "Dengarkan dulu iklannya. Lalu setujui, minta perubahan, atau tolak."
+        },
+        "price": {
+          "title": "Anda menentukan harganya",
+          "body": "Anda menagih pemasok dan menyimpan pendapatannya. Setiap pemutaran yang selesai dihitung, dan Beat Breeze tidak mengambil bagian."
+        }
+      },
+      "demo": "Minta demo",
+      "film": "Tonton film (40 detik, bahasa Inggris)",
+      "presentation": "Lihat presentasi (bahasa Inggris)",
+      "queue": {
+        "music": "Musik Anda",
+        "pauses": "Berhenti sebentar untuk iklan",
+        "ad": "Minuman oat baru",
+        "adFrom": "Iklan dari pemasok Anda",
+        "approved": "Anda setujui",
+        "continues": "Lagu yang sama berlanjut"
+      }
+    },
     "immersive": {
       "hero": {
         "eyebrow": "BMAsia · Musik, media, dan pengalaman venue",

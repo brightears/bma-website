@@ -989,6 +989,36 @@
     }
   },
   "homePage": {
+    "inStoreAds": {
+      "name": "Beat Breeze · Iklan dalam kedai",
+      "title": "Jual masa iklan di kedai anda sendiri",
+      "body": "Dengan Iklan dalam kedai, pembekal menempah iklan audio pendek di kedai anda. Anda meluluskan setiap satu, dan pendapatannya milik anda. Dibina untuk perniagaan dengan beberapa cawangan, seperti pasar raya, kedai serbaneka dan farmasi.",
+      "points": {
+        "suppliers": {
+          "title": "Pembekal melakukan kerjanya",
+          "body": "Mereka menambah iklan atau menghasilkannya dengan AI, memilih kedai dan masa, serta melihat harganya."
+        },
+        "approval": {
+          "title": "Tiada apa dimainkan tanpa kelulusan anda",
+          "body": "Dengar iklan itu dahulu. Kemudian luluskan, minta perubahan atau tolak."
+        },
+        "price": {
+          "title": "Anda menetapkan harga",
+          "body": "Anda menginvois pembekal dan menyimpan pendapatannya. Setiap main balik yang selesai dikira, dan Beat Breeze tidak mengambil sebarang bahagian."
+        }
+      },
+      "demo": "Minta demo",
+      "film": "Tonton filem (40 saat, bahasa Inggeris)",
+      "presentation": "Lihat pembentangan (bahasa Inggeris)",
+      "queue": {
+        "music": "Muzik anda",
+        "pauses": "Berhenti seketika untuk iklan",
+        "ad": "Minuman oat baharu",
+        "adFrom": "Iklan pembekal anda",
+        "approved": "Diluluskan oleh anda",
+        "continues": "Lagu yang sama disambung"
+      }
+    },
     "immersive": {
       "hero": {
         "eyebrow": "BMAsia · Muzik, media dan pengalaman venue",
