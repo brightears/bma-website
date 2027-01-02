@@ -8,108 +8,18 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Beat Breeze: every room has a mood"><meta property="og:description" content="Licensed music for hotels, restaurants, spas and shops, planned through the day. With Mia, messages, screens and radio."><meta property="og:url" content="https://bmasiamusic.com/presentations/beat-breeze.html"><meta property="og:image" content="https://bmasiamusic.com/presentations/beat-breeze/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="beat-breeze/icon.svg">
 <link rel="preload" href="beat-breeze/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:"Schibsted Grotesk";font-weight:400 700;font-display:swap;src:url(beat-breeze/schibsted-grotesk.woff2) format("woff2")}
-:root{--ink:#16130F;--quiet:#625D53;--soft:#F2F1ED;--teal:#064A50;--teal2:#0B5960;--aqua:#6FE9DC;--yellow:#F5C048;--coral:#F07F63;--sky:#A8CDEA;--mint:#BCDDC2;--piano:#EFE4B8;--night:#14130F;--pad:clamp(1.25rem,5vw,5.5rem)}
-*{box-sizing:border-box;margin:0}
-html{scroll-snap-type:y mandatory;scroll-behavior:smooth;background:#fff}
-body{font:400 1.125rem/1.5 "Schibsted Grotesk",-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
-section{min-height:100vh;min-height:100svh;scroll-snap-align:start;padding:clamp(4rem,8vh,6rem) var(--pad);display:grid;align-content:center;gap:clamp(1.75rem,4vw,4.5rem);position:relative;overflow:hidden}
-h1,h2{font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
-h1{font-size:clamp(2.9rem,7.4vw,7.6rem)}
-h2{font-size:clamp(2.1rem,4.2vw,4.2rem)}
-h3{font-size:1.4rem;font-weight:600;letter-spacing:-.015em;line-height:1.2}
-.lead{font-size:clamp(1.15rem,1.5vw,1.45rem);line-height:1.42;max-width:34em;margin-top:1.4rem;text-wrap:pretty}
-.small{font-size:.98rem;line-height:1.45;opacity:.78;max-width:38em;margin-top:1.4rem}
-.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
-.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.yellow{background:var(--yellow)}.sky{background:var(--sky)}.mint{background:var(--mint)}.piano{background:var(--piano)}.coral{background:var(--coral)}.soft{background:var(--soft)}
-.teal{background:var(--teal);color:#fff}.night{background:var(--night);color:#fff}
-.logo{height:clamp(2.3rem,3.6vw,3.2rem);width:auto;display:block}
-.shot{display:block;width:100%;height:auto;background:#fff}
-.frame{background:#fff;padding:clamp(.6rem,1.2vw,1.2rem)}
-.bleed{margin-right:calc(var(--pad)*-1)}
-.bleedl{margin-left:calc(var(--pad)*-1)}
-.tall{width:fit-content;max-width:100%;justify-self:center}.tall .shot{width:auto;max-width:100%;max-height:76vh}
-ul.points{list-style:none;padding:0;margin-top:1.8rem;display:grid;gap:.95rem;max-width:32em}
-ul.points li{padding-left:1.35rem;position:relative}
-ul.points li::before{content:"";position:absolute;left:0;top:.5em;width:.55rem;height:.55rem;background:currentColor}
-.btn{display:inline-flex;align-items:center;min-height:3.1rem;padding:.6rem 1.6rem;border-radius:99px;font-weight:600;text-decoration:none;background:var(--teal);color:#fff}
-.btn.line{background:#fff;color:var(--ink)}
-.teal .btn,.night .btn{background:var(--aqua);color:#06363B}.teal .btn.line{background:var(--teal2);color:#fff}
-.row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.2rem}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.teal :focus-visible,.night :focus-visible{outline-color:#fff}
-
-/* Opening: one day, four rooms */
-.open{padding:0;gap:0;grid-template-rows:auto minmax(0,1fr);align-content:stretch;height:100vh;height:100svh}
-.open header{padding:clamp(1.25rem,3.2vh,2.2rem) var(--pad) clamp(1.5rem,4vh,3rem)}
-.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(1.5rem,5vh,4rem)}
-.open .lead{margin-top:1.1rem}
-.day{display:flex;min-height:0}
-.part{flex:1 1 0;min-width:0;position:relative;display:flex;flex-direction:column;transition:flex-grow 1.4s cubic-bezier(.3,.7,.2,1);color:var(--ink)}
-.part.on{flex-grow:2.3}
-.part img{order:2;flex:1;min-height:0;width:100%;object-fit:cover}
-.part div{position:relative;padding:.9rem 1.1rem 1.1rem;white-space:nowrap;overflow:hidden}
-.part b{display:block;font-weight:600;font-size:clamp(1.15rem,1.9vw,1.8rem);letter-spacing:-.02em;line-height:1.15}
-.langs{position:relative}.langs summary{list-style:none;cursor:pointer;font-weight:600;min-height:2.75rem;display:flex;align-items:center;padding:0 1.15rem;background:#fff;border-radius:99px}.langs summary::-webkit-details-marker{display:none}
-.langs div{position:absolute;right:0;top:3.2rem;z-index:6;background:#fff;padding:.5rem;min-width:13rem;display:grid}
-.langs a{color:inherit;text-decoration:none;padding:.5rem .8rem}.langs a:hover{background:var(--soft)}
-
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
-.tile{padding:1.5rem;min-height:min(15rem,29vh);display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem}
-.tile p{line-height:1.42}
-.tile h3{font-size:clamp(1.5rem,2.3vw,2.2rem);letter-spacing:-.03em;line-height:1.05}
-.rules{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem}
-.rules .tile{min-height:min(22rem,42vh)}
-
-.covers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem}
-.covers img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.wall{grid-template-columns:repeat(4,minmax(0,1fr))}
-.hear{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
-.play{display:inline-flex;align-items:center;gap:.65rem;min-height:2.9rem;padding:.4rem 1.25rem .4rem 1rem;border:0;border-radius:99px;background:var(--soft);font:inherit;font-weight:600;color:inherit;cursor:pointer}
-.play i{width:.85rem;height:.95rem;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
-.play[aria-pressed=true]{background:var(--teal);color:#fff}.play[aria-pressed=true] i{clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
-.night .play,.coral .play{background:#fff;color:var(--ink)}.coral .play[aria-pressed=true]{background:var(--ink);color:#fff}
-
-.chat{background:#fff;padding:clamp(1.25rem,2.4vw,2.4rem);display:grid;gap:.8rem;align-content:start}
-.chat p{max-width:84%;padding:.85rem 1.1rem;background:var(--soft);width:fit-content}
-.chat p.me{justify-self:end;background:var(--sky)}
-.chat small,.tag{font-size:.95rem;font-weight:600;opacity:.7}
-.quote{font-size:clamp(1.3rem,2.2vw,2.1rem);line-height:1.25;letter-spacing:-.02em;font-weight:500}
-.take{display:flex;align-items:center;gap:1.25rem;background:var(--soft);padding:1rem 1.25rem;margin-top:.6rem;font-variant-numeric:tabular-nums}.take b{font-weight:600;white-space:nowrap}.wave{flex:1;display:flex;align-items:center;gap:3px;height:2.4rem;min-width:0;overflow:hidden}.wave i{flex:1;min-width:2px;background:var(--teal)}
-.radio{background:var(--night);color:#fff;padding:clamp(1.5rem,3vw,3rem);display:grid;gap:1.5rem;align-content:space-between;min-height:min(32rem,62vh)}
-.radio .tag{color:var(--aqua);opacity:1}
-.radio p+p{margin-top:1.1rem}
-.tv{background:var(--night);padding:clamp(.5rem,1vw,.9rem);position:relative}
-.tv .pic{position:relative;aspect-ratio:16/9;overflow:hidden}
-.tv img{width:100%;height:100%;object-fit:cover;display:block}
-.tv .pic div{position:absolute;left:0;bottom:0;background:#fff;color:var(--ink);padding:clamp(.8rem,1.6vw,1.5rem) clamp(1rem,2vw,2rem)}
-.tv b{display:block;font-size:clamp(1.3rem,2.5vw,2.5rem);font-weight:600;letter-spacing:-.03em;line-height:1.05}
-.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
-.plan{padding:clamp(1.5rem,2.6vw,2.6rem);display:flex;flex-direction:column}
-.plan strong{font-size:clamp(3.4rem,7vw,6.6rem);font-weight:600;letter-spacing:-.05em;line-height:.95;margin:.9rem 0 .5rem}
-.plan ul.points{gap:.7rem;margin-top:1.5rem}
-
-nav{position:fixed;right:1.1rem;bottom:1.1rem;z-index:5;display:flex;align-items:center;gap:.15rem;background:#fff;color:var(--ink);border-radius:99px;padding:.25rem;font-size:.95rem;font-weight:500;font-variant-numeric:tabular-nums}
-nav button{width:2.75rem;height:2.75rem;border:0;border-radius:99px;background:none;font:inherit;font-size:1.2rem;cursor:pointer;color:inherit}nav button:hover{background:var(--soft)}nav span{min-width:4em;text-align:center}
-@media(max-width:1180px){.rules{grid-template-columns:repeat(3,minmax(0,1fr))}.rules .tile{min-height:min(14rem,28vh)}}
-@media(max-width:860px){html{scroll-snap-type:none}.two,.two.flip,.plans{grid-template-columns:minmax(0,1fr)}section{min-height:0;padding-block:4rem}.two.flip>:first-child{order:2}.tiles,.rules{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.rules .tile{min-height:0;padding:1.1rem;gap:.7rem;justify-content:flex-start}.bleed{margin-right:0}.bleedl{margin-left:0}.tall .shot{max-height:none}.radio{min-height:0}nav{display:none}
-.open{padding:0;height:auto;grid-template-rows:auto auto}.day{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.part img{flex:none;aspect-ratio:1.15}.part div{flex:1}.part div{white-space:normal}}
-@media(max-width:480px){.tiles,.rules{grid-template-columns:minmax(0,1fr)}.chat p{max-width:92%}}
-@media(max-height:760px) and (min-width:861px){section{padding-block:3rem;gap:1.75rem}.open{padding:0;gap:0}.plan strong{font-size:4rem}.tile p,.points li,.plan li{font-size:1rem}.covers.wall img{aspect-ratio:1.25}.tile{padding:1.15rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.part{transition:none}}
-@media print{@page{size:1440px 810px;margin:0}html{scroll-snap-type:none}nav,.langs{display:none}section{height:810px;min-height:0;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-</style>
+<link rel="stylesheet" href="beat-breeze/deck.css?v=1">
 </head>
 <body>
 <section class="open yellow" aria-label="Beat Breeze">
   <header>
     <div class="bar"><img class="logo" src="beat-breeze/logo.webp" alt="Beat Breeze by BMAsia Music">
     <details class="langs"><summary>Language</summary><div>
-      <a lang="th" href="beat-breeze-th.html">ไทย</a><a lang="zh" href="beat-breeze-zh.html">简体中文</a><a lang="vi" href="beat-breeze-vi.html">Tiếng Việt</a><a lang="id" href="beat-breeze-id.html">Bahasa Indonesia</a><a lang="ms" href="beat-breeze-ms.html">Bahasa Melayu</a><a lang="ko" href="beat-breeze-ko.html">한국어</a><a lang="ja" href="beat-breeze-ja.html">日本語</a><a lang="ar" dir="rtl" href="beat-breeze-ar.html">العربية</a>
+      <a lang="en" href="beat-breeze.html">English</a><a lang="th" href="beat-breeze-th.html">ไทย</a><a lang="zh" href="beat-breeze-zh.html">简体中文</a><a lang="vi" href="beat-breeze-vi.html">Tiếng Việt</a><a lang="id" href="beat-breeze-id.html">Bahasa Indonesia</a><a lang="ms" href="beat-breeze-ms.html">Bahasa Melayu</a><a lang="ko" href="beat-breeze-ko.html">한국어</a><a lang="ja" href="beat-breeze-ja.html">日本語</a><a lang="ar" dir="rtl" href="beat-breeze-ar.html">العربية</a>
     </div></details></div>
     <h1>Every room has a mood</h1>
     <p class="lead">Beat Breeze plays the right music in each part of your venue and changes it through the day.</p>
+    <div class="tour"><button class="btn" id="tour"><i class="sign"></i>Listen to the tour</button><span>About 9 minutes, with sound</span></div>
   </header>
   <div class="day" aria-label="One day of music">
     <div class="part on"><img src="beat-breeze/japanese-cafe-songs.webp" alt=""><div style="background:var(--piano)">Morning<b>Japanese Café Songs</b></div></div>
@@ -162,14 +72,19 @@ nav button{width:2.75rem;height:2.75rem;border:0;border-radius:99px;background:n
   <div><h2>Meet Mia, your music agent</h2>
   <p class="lead">Tell her what you need in your own words. She finds the music, plans the day and explains why.</p>
   <ul class="points"><li>Nothing changes until you say yes.</li><li>She also suggests changes herself, with the reason for each one.</li><li>You can give her another name.</li></ul></div>
-  <div class="tall"><img class="shot" src="beat-breeze/mia.webp" width="784" height="1254" alt="A chat with Mia: she suggests a schedule for the spa, with a button to apply it"></div>
+  <div class="mia" role="img" aria-label="A chat with Mia: she suggests a schedule for the spa, with a button to apply it">
+    <div class="who"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#064A50"/><path d="M17.5 17.5h4v11h-4zM26.5 17.5h4v11h-4z" fill="#6FE9DC"/></svg><p><b>Mia</b>Your music agent</p></div>
+    <p class="me">We open every day from 9 to 9. Calm in the morning, warmer in the afternoon, very quiet in the evening. Instrumental only.</p>
+    <p>Here’s my suggestion. Nothing changes until you apply it.</p>
+    <div class="plan3"><h3>Spa, all week</h3><p>Every day</p><dl><dt>09:00–13:00</dt><dd>Thai Spa Light</dd><dt>13:00–17:00</dt><dd>Mediterranean Slow Days</dd><dt>17:00–21:00</dt><dd>Piano in the Sun</dd></dl><p class="do"><span>Apply</span>Not now</p></div>
+    <p class="ask">Ask Mia for anything</p></div>
 </section>
 
 <section class="two flip piano">
   <div class="chat" role="img" aria-label="Example chat about the music in a hotel"><small>Your assistant, connected to Beat Breeze</small>
-    <p class="me">What’s playing in the lobby?</p><p>The Jazz Lounge, until 17:00. Then Paris Café Jazz.</p><p class="me">Turn it down a little, please.</p><p>Done. The lobby went from 60 to 45.</p><p class="me">And quiet music in the spa from six tomorrow?</p><p>I’ve prepared it: Thai Spa Light in the spa, tomorrow from 18:00. Shall I set it?</p></div>
+    <p class="me">What’s playing in the lobby?</p><p>The Jazz Lounge, until 17:00. Then Paris Café Jazz.</p><p class="me">Turn it down a little, please.</p><p>Done. The lobby went from 60 to 45.</p><p class="me">And quiet music in the spa from six tomorrow?</p><p>Done. Thai Spa Light plays in the spa tomorrow from 18:00.</p></div>
   <div><h2>Use it where you already are</h2>
-  <ul class="points"><li><b>On your phone:</b> Beat Breeze Remote shows your zones. Pause, skip, change the volume or ask Mia. It’s free for iPhone, iPad and Android.</li><li><b>In ChatGPT or Claude:</b> add Beat Breeze to the assistant you already use. Scheduled changes ask for your yes first.</li><li><b>On your computer:</b> the full dashboard, in 11 languages.</li></ul></div>
+  <ul class="points"><li><b>On your phone:</b> Beat Breeze Remote shows your zones. Pause, skip, change the volume or ask Mia. It’s free for iPhone, iPad and Android.</li><li><b>In ChatGPT or Claude:</b> add Beat Breeze to the assistant you already use. It can change your schedule too.</li><li><b>On your computer:</b> the full dashboard, in 11 languages.</li></ul></div>
 </section>
 
 <section aria-label="Automations">
@@ -239,9 +154,9 @@ nav button{width:2.75rem;height:2.75rem;border:0;border-radius:99px;background:n
 <section aria-label="Prices">
   <h2>Run it yourself, or let us run it</h2>
   <div class="plans">
-    <div class="plan yellow"><h3>You run it</h3><strong>$15</strong><p>per zone and month, or $150 per zone and year</p>
+    <div class="plan yellow"><h3>You run it</h3><strong>$15</strong><p>per zone per month, or $150 per zone per year</p>
     <ul class="points"><li>Music, schedules, automations, messages and screens</li><li>30 AI credits for each zone every month</li><li>App updates and team seats included</li><li>Try one zone free for 14 days. We ask for a card, and you can cancel before the trial ends.</li></ul></div>
-    <div class="plan teal"><h3>BMAsia runs it for you</h3><strong>$260</strong><p>per zone and year</p>
+    <div class="plan teal"><h3>BMAsia runs it for you</h3><strong>$260</strong><p>per zone per year</p>
     <ul class="points"><li>We look after your music and your Radio station, and refresh the playlists and schedules with the seasons</li><li>A dedicated account manager</li><li>Technical support around the clock</li><li>We arrange your trial, no card needed</li></ul></div>
   </div>
   <p class="small" style="margin-top:0">Prices in US dollars. More AI credits can be bought at any time.</p>
@@ -255,26 +170,7 @@ nav button{width:2.75rem;height:2.75rem;border:0;border-radius:99px;background:n
   <div><h3>Made by BMAsia</h3><p class="lead">We have designed music for hotels, restaurants, shops and spas since 2002. Beat Breeze is made by the same people, and they answer when you need them.</p><p class="small">The screens in this presentation show example data.</p></div>
 </section>
 
-<nav aria-label="Slides"><button id="up" aria-label="Previous slide">↑</button><span id="n"></span><button id="dn" aria-label="Next slide">↓</button></nav>
-<script>
-const s=[...document.querySelectorAll("section")],$=(i)=>document.getElementById(i);
-const at=()=>s.reduce((b,e,i)=>Math.abs(e.getBoundingClientRect().top)<Math.abs(s[b].getBoundingClientRect().top)?i:b,0);
-let now=-1,audio=null,button=null;
-const stop=()=>{if(audio)audio.pause();if(button)button.setAttribute("aria-pressed","false");audio=button=null};
-const show=()=>{const i=at();if(i===now)return;if(button&&!s[i].contains(button))stop();now=i;$("n").textContent=i+1+" / "+s.length;history.replaceState(null,"","#"+(i+1))};
-const go=(d)=>s[Math.max(0,Math.min(s.length-1,at()+d))].scrollIntoView();
-const jump=()=>{const m=location.hash.match(/^#(?:slide-)?(\d+)$/);if(m&&s[m[1]-1]&&m[1]-1!==now)s[m[1]-1].scrollIntoView({behavior:"instant"})};
-jump();addEventListener("load",jump);addEventListener("hashchange",jump);
-addEventListener("scroll",show,{passive:true});show();$("up").onclick=()=>go(-1);$("dn").onclick=()=>go(1);
-addEventListener("keydown",(e)=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const c=e.target.matches("a,button,summary");if(e.key==="Escape")document.querySelector(".langs").open=false;
-if(["ArrowDown","ArrowRight","PageDown"].includes(e.key)||(e.key===" "&&!c&&!e.shiftKey)){e.preventDefault();go(1)}
-if(["ArrowUp","ArrowLeft","PageUp"].includes(e.key)||(e.key===" "&&!c&&e.shiftKey)){e.preventDefault();go(-1)}
-if(e.key==="Home"){e.preventDefault();s[0].scrollIntoView()}if(e.key==="End"){e.preventDefault();s.at(-1).scrollIntoView()}});
-addEventListener("click",(e)=>{const l=document.querySelector(".langs");if(!l.contains(e.target))l.open=false});
-document.querySelectorAll(".play").forEach((b)=>b.onclick=()=>{const same=b===button;stop();if(same)return;button=b;audio=new Audio("beat-breeze/"+b.dataset.src+".mp3");audio.onended=stop;audio.onerror=stop;b.setAttribute("aria-pressed","true");audio.play().catch(stop)});
-document.querySelectorAll(".wave").forEach((w,k)=>w.innerHTML=Array.from({length:44},(_,i)=>`<i style="height:${Math.round(22+68*Math.abs(Math.sin(i*(.53+k*.21))*Math.cos(i*.19+k)))}%"></i>`).join(""));
-const parts=[...document.querySelectorAll(".part")];let p=0;
-if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>{if(now!==0||document.hidden)return;parts[p].classList.remove("on");p=(p+1)%parts.length;parts[p].classList.add("on")},3600);
-</script>
+<nav aria-label="Slides" data-play="Listen" data-pause="Pause" data-again="Listen again" data-error="Try again"><button class="voice" id="voice"><i class="sign"></i><span>Listen</span><u></u></button><button id="up" aria-label="Previous slide">↑</button><span id="n"></span><button id="dn" aria-label="Next slide">↓</button></nav>
+<script src="beat-breeze/deck.js?v=1"></script>
 </body>
 </html>
